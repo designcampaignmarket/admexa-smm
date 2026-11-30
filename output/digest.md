@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 30 November 2026, 12:59 UTC  
+**Collected:** 30 November 2026, 18:56 UTC  
 **Sources:** 12/18 available  
-**Items:** 58
+**Items:** 57
 
 ---
 
@@ -11,6 +11,7 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) 2026-11-30
 - [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 2026-11-30
 - [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html) 2026-11-28
 - [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) 2026-11-27
@@ -19,7 +20,6 @@
 - [ECB and Sveriges Riksbank conclude agreement for Sweden to join T2](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html) 2026-11-25
 - [Card payments edge past cash in shops; euro area consumers want both](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html) 2026-11-25
 - [Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html) 2026-11-24
-- [Philip R. Lane: Climate change and monetary policy](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf) 2026-11-23
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -64,7 +64,6 @@
 - [Guidance: Lead sponsor applications: caseworker guidance](https://www.gov.uk/government/publications/lead-sponsor-applications-caseworker-guidance) 2026-11-25
 - [Using the ‘UK Immigration: ID Check’ app](https://www.gov.uk/guidance/using-the-uk-immigration-id-check-app) 2026-11-25
 - [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-11-24
-- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-11-23
 
 ### Knight Frank Research
 *Real estate*
@@ -110,7 +109,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 15 items |
+| UK Visas and Immigration | B | RSS | ok 14 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
