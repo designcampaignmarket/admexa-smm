@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 30 November 2026, 07:17 UTC  
+**Collected:** 30 November 2026, 12:59 UTC  
 **Sources:** 12/18 available  
-**Items:** 50
+**Items:** 58
 
 ---
 
@@ -11,6 +11,7 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 2026-11-30
 - [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html) 2026-11-28
 - [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) 2026-11-27
 - [ECB Consumer Expectations Survey results – October 2026](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html) 2026-11-27
@@ -19,11 +20,11 @@
 - [Card payments edge past cash in shops; euro area consumers want both](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html) 2026-11-25
 - [Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html) 2026-11-24
 - [Philip R. Lane: Climate change and monetary policy](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf) 2026-11-23
-- [ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html) 2026-11-23
 
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
 - [DRSP supervisory responsibilities remain unchanged following ESMA assessment](https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment)
 - [EU seeks nominations for stakeholder group on tokenisation standards in finance](https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance)
 - [ESMA publishes latest edition of its newsletter](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45)
@@ -33,7 +34,6 @@
 - [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-27)
 - [ESMA finalises the review of guidelines on the delay in disclosure of inside information](https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information)
 - [One year to go for T+1 settlement: the regulatory framework is complete, now let’s make it happen](https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it)
-- [ESMA updates its manual on transparency with new guidance for OTC derivatives and tick-size regime](https://www.esma.europa.eu/press-news/esma-news/esma-updates-its-manual-transparency-new-guidance-otc-derivatives-and-tick)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -50,8 +50,10 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-11-27
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-11-27
+- [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-11-30
+- [Guidance: Illegal working civil penalties national report](https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report) 2026-11-30
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-11-30
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-11-30
 - [Guidance: India: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/india-tuberculosis-test-clinics-for-a-uk-visa) 2026-11-26
 - [Guidance: Nigeria: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-nigeria) 2026-11-26
 - [Official Statistics: Statistical compliance for Migration transparency data](https://www.gov.uk/government/statistics/statistical-compliance-for-migration-transparency-data) 2026-11-26
@@ -73,6 +75,16 @@
 - [The Residence Report](https://www.knightfrank.com/research/reports/global/the-residence-report)
 - [Asia Pacific Logistics Highlights](https://www.knightfrank.com/research/reports/apac/asia-pacific-logistics-highlights-2083)
 - [Data Centres Global Report](https://www.knightfrank.com/content/e4deecad-96cb-4624-8bc3-0c6ebee5e1d9/data-centres-global)
+
+### EU Digital Strategy
+*AI, EU digital policy*
+
+- [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
+- [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
+- [European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education](https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education)
+- [European Cinema Nights returns for 2026 edition, celebrating 35 years of MEDIA](https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media)
+- [Call for participants: workshop on embedded evaluations of GPAI models with systemic risk](https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk)
+- [AI Act scientific panel holds second regular meeting](https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting)
 
 ### ECIA News
 *Components, supply chains*
@@ -98,14 +110,14 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 13 items |
+| UK Visas and Immigration | B | RSS | ok 15 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
 | KPMG EU Tax Centre | A | HTML | ok 6 items |
 | Private Equity News | A | HTML | err 401 Client Error: HTTP Forbidden for url: https://www.penews.com/ |
 | Knight Frank Research | B | HTML | ok 6 items |
-| EU Digital Strategy | B | HTML | ok 0 items |
+| EU Digital Strategy | B | HTML | ok 6 items |
 | ECIA News | B | HTML | ok 6 items |
 | Art Basel / UBS Art Market | B | HTML | ok 0 items |
 

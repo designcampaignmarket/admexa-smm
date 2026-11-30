@@ -1,11 +1,24 @@
 {
-  "fetched_at": "2026-11-30T07:17:42.481816+00:00",
-  "fetched_at_human": "30 November 2026, 07:17 UTC",
+  "fetched_at": "2026-11-30T12:59:58.451838+00:00",
+  "fetched_at_human": "30 November 2026, 12:59 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 50,
+  "total_items": 58,
   "items": [
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "summary": "",
+      "date": "2026-11-30",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
     {
       "source_id": "ecb",
       "source_name": "ECB Press",
@@ -111,15 +124,15 @@
       "status": "new"
     },
     {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
+      "source_id": "esma",
+      "source_name": "ESMA",
+      "pillar": "EU markets regulation, MiCA",
       "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "summary": "",
-      "date": "2026-11-23",
+      "admexa_service": "Capital structure, digital assets",
+      "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
+      "summary": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents 30 November 2026 Board of Appeal Joint Committee The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life and Health AD (DallBogg) against the European Insurance and Occup",
+      "date": "",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -241,15 +254,28 @@
       "status": "new"
     },
     {
-      "source_id": "esma",
-      "source_name": "ESMA",
-      "pillar": "EU markets regulation, MiCA",
-      "priority": "A",
-      "admexa_service": "Capital structure, digital assets",
-      "title": "ESMA updates its manual on transparency with new guidance for OTC derivatives and tick-size regime",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-updates-its-manual-transparency-new-guidance-otc-derivatives-and-tick",
-      "summary": "ESMA updates its manual on transparency with new guidance for OTC derivatives and tick-size regime 15 October 2026 Trading The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, has updated its manual on transparency to provide further guidance on the identification of over-the-counter (OTC) derivatives subject to transparency requirements and to enhance supervisory",
-      "date": "",
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Illegal working civil penalties for UK employers",
+      "url": "https://www.gov.uk/government/publications/illegal-working-penalties-uk-report",
+      "summary": "A quarterly report listing the fines (civil penalties) for illegal working given to employers in the UK.",
+      "date": "2026-11-30",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Illegal working civil penalties national report",
+      "url": "https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report",
+      "summary": "This report shows the number of illegal working civil penalties from 1 April to 30 June 2026.",
+      "date": "2026-11-30",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -262,7 +288,7 @@
       "title": "Guidance: Register of licensed sponsors: students",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -275,7 +301,7 @@
       "title": "Guidance: Register of licensed sponsors: workers",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -579,6 +605,84 @@
       "status": "new"
     },
     {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "European Cinema Nights returns for 2026 edition, celebrating 35 years of MEDIA",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "AI Act scientific panel holds second regular meeting",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
       "source_id": "ecia",
       "source_name": "ECIA News",
       "pillar": "Components, supply chains",
@@ -710,7 +814,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 13 items"
+      "status": "ok 15 items"
     },
     {
       "source": "ENISA",
@@ -752,7 +856,7 @@
       "source": "EU Digital Strategy",
       "priority": "B",
       "method": "HTML",
-      "status": "ok 0 items"
+      "status": "ok 6 items"
     },
     {
       "source": "ECIA News",
