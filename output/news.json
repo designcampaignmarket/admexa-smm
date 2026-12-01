@@ -1,11 +1,24 @@
 {
-  "fetched_at": "2026-12-01T01:17:33.801404+00:00",
-  "fetched_at_human": "01 December 2026, 01:17 UTC",
+  "fetched_at": "2026-12-01T08:13:47.915737+00:00",
+  "fetched_at_human": "01 December 2026, 08:13 UTC",
   "max_age_days": 7,
-  "sources_ok": 11,
+  "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 57,
+  "total_items": 52,
   "items": [
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "summary": "",
+      "date": "2026-12-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
     {
       "source_id": "ecb",
       "source_name": "ECB Press",
@@ -592,84 +605,6 @@
       "status": "new"
     },
     {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "European Cinema Nights returns for 2026 edition, celebrating 35 years of MEDIA",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "AI Act scientific panel holds second regular meeting",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
       "source_id": "ecia",
       "source_name": "ECIA News",
       "pillar": "Components, supply chains",
@@ -765,7 +700,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 9 items"
+      "status": "ok 10 items"
     },
     {
       "source": "ESMA",
@@ -783,7 +718,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
+      "status": "ok 0 items"
     },
     {
       "source": "IEA",
@@ -843,7 +778,7 @@
       "source": "EU Digital Strategy",
       "priority": "B",
       "method": "HTML",
-      "status": "ok 6 items"
+      "status": "ok 0 items"
     },
     {
       "source": "ECIA News",
