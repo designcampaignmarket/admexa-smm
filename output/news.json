@@ -1,11 +1,50 @@
 {
-  "fetched_at": "2026-12-02T13:53:38.243731+00:00",
-  "fetched_at_human": "02 December 2026, 13:53 UTC",
+  "fetched_at": "2026-12-02T19:46:41.368272+00:00",
+  "fetched_at_human": "02 December 2026, 19:46 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 58,
+  "total_items": 59,
   "items": [
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "summary": "",
+      "date": "2026-12-02",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "summary": "",
+      "date": "2026-12-02",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "summary": "",
+      "date": "2026-12-02",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
     {
       "source_id": "ecb",
       "source_name": "ECB Press",
@@ -120,19 +159,6 @@
       "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
       "summary": "",
       "date": "2026-11-26",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "summary": "",
-      "date": "2026-11-25",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -432,19 +458,6 @@
       "url": "https://www.gov.uk/government/statistical-data-sets/migration-transparency-data",
       "summary": "Data on Border Force, UK Visas and Immigration, Immigration Enforcement and Passports, Citizenship and Civil Registration performance.",
       "date": "2026-11-26",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Applications for a fee waiver: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/applications-for-a-fee-waiver-and-refunds",
-      "summary": "Immigration staff guidance on processing applications for a fee waiver.",
-      "date": "2026-11-25",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -778,7 +791,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 10 items"
+      "status": "ok 12 items"
     },
     {
       "source": "ESMA",
@@ -814,7 +827,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 14 items"
+      "status": "ok 13 items"
     },
     {
       "source": "ENISA",

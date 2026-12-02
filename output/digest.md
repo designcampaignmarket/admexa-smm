@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 02 December 2026, 13:53 UTC  
+**Collected:** 02 December 2026, 19:46 UTC  
 **Sources:** 12/18 available  
-**Items:** 58
+**Items:** 59
 
 ---
 
@@ -11,6 +11,9 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html) 2026-12-02
+- [Philip R. Lane: Interview with Die Zeit](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html) 2026-12-02
+- [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html) 2026-12-02
 - [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html) 2026-12-02
 - [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 2026-12-02
 - [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 2026-12-01
@@ -20,7 +23,6 @@
 - [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) 2026-11-27
 - [ECB Consumer Expectations Survey results – October 2026](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html) 2026-11-27
 - [Meeting of 28-29 October 2026](https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html) 2026-11-26
-- [ECB and Sveriges Riksbank conclude agreement for Sweden to join T2](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html) 2026-11-25
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -64,7 +66,6 @@
 - [Guidance: Nigeria: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-nigeria) 2026-11-26
 - [Official Statistics: Statistical compliance for Migration transparency data](https://www.gov.uk/government/statistics/statistical-compliance-for-migration-transparency-data) 2026-11-26
 - [Migration transparency data](https://www.gov.uk/government/statistical-data-sets/migration-transparency-data) 2026-11-26
-- [Guidance: Applications for a fee waiver: caseworker guidance](https://www.gov.uk/government/publications/applications-for-a-fee-waiver-and-refunds) 2026-11-25
 
 ### Knight Frank Research
 *Real estate*
@@ -104,13 +105,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 10 items |
+| ECB Press | A | RSS | ok 12 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 14 items |
+| UK Visas and Immigration | B | RSS | ok 13 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
