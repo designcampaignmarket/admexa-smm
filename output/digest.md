@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 02 December 2026, 08:08 UTC  
+**Collected:** 02 December 2026, 13:53 UTC  
 **Sources:** 12/18 available  
 **Items:** 58
 
@@ -11,6 +11,8 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html) 2026-12-02
+- [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 2026-12-02
 - [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 2026-12-01
 - [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) 2026-11-30
 - [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 2026-11-30
@@ -19,7 +21,6 @@
 - [ECB Consumer Expectations Survey results – October 2026](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html) 2026-11-27
 - [Meeting of 28-29 October 2026](https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html) 2026-11-26
 - [ECB and Sveriges Riksbank conclude agreement for Sweden to join T2](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html) 2026-11-25
-- [Card payments edge past cash in shops; euro area consumers want both](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html) 2026-11-25
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -50,12 +51,13 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-02
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-02
+- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-02
+- [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
 - [Guidance: UK tuberculosis technical instructions](https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions) 2026-12-01
 - [Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa) 2026-12-01
 - [Guidance: UKRI endorsement: endorsed funders (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-endorsed-funders-global-talent-visa) 2026-12-01
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-01
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-01
-- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-01
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-11-30
 - [Guidance: Illegal working civil penalties national report](https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report) 2026-11-30
 - [Guidance: India: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/india-tuberculosis-test-clinics-for-a-uk-visa) 2026-11-26
@@ -63,8 +65,6 @@
 - [Official Statistics: Statistical compliance for Migration transparency data](https://www.gov.uk/government/statistics/statistical-compliance-for-migration-transparency-data) 2026-11-26
 - [Migration transparency data](https://www.gov.uk/government/statistical-data-sets/migration-transparency-data) 2026-11-26
 - [Guidance: Applications for a fee waiver: caseworker guidance](https://www.gov.uk/government/publications/applications-for-a-fee-waiver-and-refunds) 2026-11-25
-- [Guidance: Chapter 08 – appendix FM family members: caseworker guidance](https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members) 2026-11-25
-- [Guidance: Innovator Founder: caseworker guidance](https://www.gov.uk/government/publications/innovator-appendix-w-workers) 2026-11-25
 
 ### Knight Frank Research
 *Real estate*
@@ -79,12 +79,12 @@
 ### EU Digital Strategy
 *AI, EU digital policy*
 
+- [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
 - [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
-- [European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education](https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education)
+- [Commission adopts first action plan to support women in research, innovation and startups](https://digital-strategy.ec.europa.eu/en/news/commission-adopts-first-action-plan-support-women-research-innovation-and-startups)
+- [Europe moves to make the Single Market for research and innovation a reality](https://digital-strategy.ec.europa.eu/en/news/europe-moves-make-single-market-research-and-innovation-reality)
 - [European Cinema Nights returns for 2026 edition, celebrating 35 years of MEDIA](https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media)
-- [Call for participants: workshop on embedded evaluations of GPAI models with systemic risk](https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk)
-- [AI Act scientific panel holds second regular meeting](https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting)
 
 ### ECIA News
 *Components, supply chains*
@@ -104,13 +104,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 9 items |
+| ECB Press | A | RSS | ok 10 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 15 items |
+| UK Visas and Immigration | B | RSS | ok 14 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
