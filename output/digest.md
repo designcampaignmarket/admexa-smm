@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 03 December 2026, 08:13 UTC  
+**Collected:** 03 December 2026, 13:54 UTC  
 **Sources:** 12/18 available  
-**Items:** 59
+**Items:** 55
 
 ---
 
@@ -22,7 +22,6 @@
 - [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html) 2026-11-28
 - [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html) 2026-11-27
 - [ECB Consumer Expectations Survey results – October 2026](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html) 2026-11-27
-- [Meeting of 28-29 October 2026](https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html) 2026-11-26
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -53,8 +52,8 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-02
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-02
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-03
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-03
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-02
 - [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
 - [Guidance: UK tuberculosis technical instructions](https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions) 2026-12-01
@@ -63,9 +62,6 @@
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-11-30
 - [Guidance: Illegal working civil penalties national report](https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report) 2026-11-30
 - [Guidance: India: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/india-tuberculosis-test-clinics-for-a-uk-visa) 2026-11-26
-- [Guidance: Nigeria: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-nigeria) 2026-11-26
-- [Official Statistics: Statistical compliance for Migration transparency data](https://www.gov.uk/government/statistics/statistical-compliance-for-migration-transparency-data) 2026-11-26
-- [Migration transparency data](https://www.gov.uk/government/statistical-data-sets/migration-transparency-data) 2026-11-26
 
 ### Knight Frank Research
 *Real estate*
@@ -83,9 +79,9 @@
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
 - [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
-- [Commission adopts first action plan to support women in research, innovation and startups](https://digital-strategy.ec.europa.eu/en/news/commission-adopts-first-action-plan-support-women-research-innovation-and-startups)
-- [Europe moves to make the Single Market for research and innovation a reality](https://digital-strategy.ec.europa.eu/en/news/europe-moves-make-single-market-research-and-innovation-reality)
-- [European Cinema Nights returns for 2026 edition, celebrating 35 years of MEDIA](https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media)
+- [Workshop on transparency obligations for content moderation under the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/workshop-transparency-obligations-content-moderation-under-digital-services-act)
+- [Safer Internet Forum to address child safety and cyberbullying](https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying)
+- [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and)
 
 ### ECIA News
 *Components, supply chains*
@@ -105,13 +101,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 12 items |
+| ECB Press | A | RSS | ok 11 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 13 items |
+| UK Visas and Immigration | B | RSS | ok 10 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
