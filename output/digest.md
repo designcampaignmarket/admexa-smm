@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 03 December 2026, 13:54 UTC  
+**Collected:** 03 December 2026, 19:43 UTC  
 **Sources:** 12/18 available  
-**Items:** 55
+**Items:** 54
 
 ---
 
@@ -61,7 +61,6 @@
 - [Guidance: UKRI endorsement: endorsed funders (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-endorsed-funders-global-talent-visa) 2026-12-01
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-11-30
 - [Guidance: Illegal working civil penalties national report](https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report) 2026-11-30
-- [Guidance: India: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/india-tuberculosis-test-clinics-for-a-uk-visa) 2026-11-26
 
 ### Knight Frank Research
 *Real estate*
@@ -80,8 +79,8 @@
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
 - [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
 - [Workshop on transparency obligations for content moderation under the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/workshop-transparency-obligations-content-moderation-under-digital-services-act)
-- [Safer Internet Forum to address child safety and cyberbullying](https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying)
 - [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and)
+- [Safer Internet Forum to address child safety and cyberbullying](https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying)
 
 ### ECIA News
 *Components, supply chains*
@@ -107,7 +106,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 10 items |
+| UK Visas and Immigration | B | RSS | ok 9 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |

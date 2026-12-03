@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T13:54:55.964338+00:00",
-  "fetched_at_human": "03 December 2026, 13:54 UTC",
+  "fetched_at": "2026-12-03T19:43:50.070659+00:00",
+  "fetched_at_human": "03 December 2026, 19:43 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 55,
+  "total_items": 54,
   "items": [
     {
       "source_id": "ecb",
@@ -397,19 +397,6 @@
       "status": "new"
     },
     {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: India: tuberculosis test clinics for a UK visa",
-      "url": "https://www.gov.uk/government/publications/india-tuberculosis-test-clinics-for-a-uk-visa",
-      "summary": "Where to get tested for tuberculosis (TB) in India for your UK visa application.",
-      "date": "2026-11-26",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
       "source_id": "kpmg_eu_tax",
       "source_name": "KPMG EU Tax Centre",
       "pillar": "EU taxes",
@@ -623,8 +610,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Safer Internet Forum to address child safety and cyberbullying",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
+      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -636,8 +623,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+      "title": "Safer Internet Forum to address child safety and cyberbullying",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -775,7 +762,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 10 items"
+      "status": "ok 9 items"
     },
     {
       "source": "ENISA",
