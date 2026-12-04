@@ -1,11 +1,37 @@
 {
-  "fetched_at": "2026-12-04T07:03:15.854368+00:00",
-  "fetched_at_human": "04 December 2026, 07:03 UTC",
+  "fetched_at": "2026-12-04T13:07:57.845206+00:00",
+  "fetched_at_human": "04 December 2026, 13:07 UTC",
   "max_age_days": 7,
-  "sources_ok": 12,
+  "sources_ok": 11,
   "sources_total": 18,
-  "total_items": 48,
+  "total_items": 55,
   "items": [
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "summary": "",
+      "date": "2026-12-04",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ecb",
+      "source_name": "ECB Press",
+      "pillar": "ECB decisions, banking",
+      "priority": "A",
+      "admexa_service": "Banking architecture",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "summary": "",
+      "date": "2026-12-04",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
     {
       "source_id": "ecb",
       "source_name": "ECB Press",
@@ -131,19 +157,6 @@
       "admexa_service": "Banking architecture",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "summary": "",
-      "date": "2026-11-27",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "summary": "",
       "date": "2026-11-27",
       "fetch_method": "RSS",
@@ -285,10 +298,10 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
-      "title": "Guidance: Register of licensed sponsors: students",
-      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-      "date": "2026-12-03",
+      "title": "Guidance: Register of licensed sponsors: workers",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+      "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+      "date": "2026-12-04",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -298,10 +311,10 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
-      "title": "Guidance: Register of licensed sponsors: workers",
-      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-      "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-      "date": "2026-12-03",
+      "title": "Guidance: Register of licensed sponsors: students",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+      "date": "2026-12-04",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -553,6 +566,84 @@
       "status": "new"
     },
     {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Commission seeks feedback on Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
       "source_id": "ecia",
       "source_name": "ECIA News",
       "pillar": "Components, supply chains",
@@ -648,7 +739,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 11 items"
+      "status": "ok 12 items"
     },
     {
       "source": "ESMA",
@@ -666,7 +757,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 0 items"
+      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
     },
     {
       "source": "IEA",
@@ -726,7 +817,7 @@
       "source": "EU Digital Strategy",
       "priority": "B",
       "method": "HTML",
-      "status": "ok 0 items"
+      "status": "ok 6 items"
     },
     {
       "source": "ECIA News",
