@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-04T13:07:57.845206+00:00",
-  "fetched_at_human": "04 December 2026, 13:07 UTC",
+  "fetched_at": "2026-12-04T18:55:33.656824+00:00",
+  "fetched_at_human": "04 December 2026, 18:55 UTC",
   "max_age_days": 7,
-  "sources_ok": 11,
+  "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 55,
+  "total_items": 54,
   "items": [
     {
       "source_id": "ecb",
@@ -146,19 +146,6 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
       "summary": "",
       "date": "2026-11-28",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "summary": "",
-      "date": "2026-11-27",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -610,34 +597,34 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Commission seeks feedback on Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
       "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
       "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Winners of the European Digital Connectivity Awards 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/winners-european-digital-connectivity-awards-2026",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -739,7 +726,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 12 items"
+      "status": "ok 11 items"
     },
     {
       "source": "ESMA",
@@ -757,7 +744,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
+      "status": "ok 0 items"
     },
     {
       "source": "IEA",
