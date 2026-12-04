@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 03 December 2026, 19:43 UTC  
+**Collected:** 04 December 2026, 01:58 UTC  
 **Sources:** 12/18 available  
 **Items:** 54
 
@@ -85,12 +85,12 @@
 ### ECIA News
 *Components, supply chains*
 
-- [December 2, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/01/november-18-copy/)
+- [ECIA Publishes 2026 Annual Report](https://www.ecianow.org/2026/12/03/ecia-publishes-annual-report/)
+- [December 2, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/01/december-2-the-source/)
 - [ECIA Industry Alert: China Business Advisory – December 1, 2026](https://www.ecianow.org/2026/12/01/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors-copy/)
 - [ECIA Industry Alert: Immediate Export Control Changes on Advanced Computing Semiconductors – November 19, 2026](https://www.ecianow.org/2026/11/19/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors/)
 - [November 18, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/11/18/november-18/)
 - [ECIA Welcomes New Members Nov 2026](https://www.ecianow.org/2026/11/13/ecia-welcomes-new-members-nov-2026/)
-- [November 11, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/11/11/november-11/)
 
 ---
 
