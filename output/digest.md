@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 05 December 2026, 06:57 UTC  
+**Collected:** 05 December 2026, 12:50 UTC  
 **Sources:** 12/18 available  
-**Items:** 54
+**Items:** 53
 
 ---
 
@@ -21,7 +21,6 @@
 - [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 2026-12-01
 - [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) 2026-11-30
 - [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 2026-11-30
-- [Boris Vujčić: Interview with Kurier](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html) 2026-11-28
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -100,7 +99,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 11 items |
+| ECB Press | A | RSS | ok 10 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |

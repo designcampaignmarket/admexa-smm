@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-05T06:57:39.399452+00:00",
-  "fetched_at_human": "05 December 2026, 06:57 UTC",
+  "fetched_at": "2026-12-05T12:50:05.036913+00:00",
+  "fetched_at_human": "05 December 2026, 12:50 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 54,
+  "total_items": 53,
   "items": [
     {
       "source_id": "ecb",
@@ -133,19 +133,6 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
       "summary": "",
       "date": "2026-11-30",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "summary": "",
-      "date": "2026-11-28",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -726,7 +713,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 11 items"
+      "status": "ok 10 items"
     },
     {
       "source": "ESMA",
