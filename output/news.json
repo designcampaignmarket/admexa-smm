@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-04T18:55:33.656824+00:00",
-  "fetched_at_human": "04 December 2026, 18:55 UTC",
+  "fetched_at": "2026-12-05T01:01:42.723679+00:00",
+  "fetched_at_human": "05 December 2026, 01:01 UTC",
   "max_age_days": 7,
-  "sources_ok": 12,
+  "sources_ok": 11,
   "sources_total": 18,
-  "total_items": 54,
+  "total_items": 50,
   "items": [
     {
       "source_id": "ecb",
@@ -558,8 +558,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "EU ban on AI ‘nudification' apps starts to apply",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "title": "Commission launches Data Act legal helpdesk",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-data-act-legal-helpdesk",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -571,60 +571,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Winners of the European Digital Connectivity Awards 2026",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/winners-european-digital-connectivity-awards-2026",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "title": "Data-driven transformation: introducing the BDTI essentials online course",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/data-driven-transformation-introducing-bdti-essentials-online-course",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -744,7 +692,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 0 items"
+      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
     },
     {
       "source": "IEA",
@@ -804,7 +752,7 @@
       "source": "EU Digital Strategy",
       "priority": "B",
       "method": "HTML",
-      "status": "ok 6 items"
+      "status": "ok 2 items"
     },
     {
       "source": "ECIA News",
