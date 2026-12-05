@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 05 December 2026, 01:01 UTC  
-**Sources:** 11/18 available  
-**Items:** 50
+**Collected:** 05 December 2026, 06:57 UTC  
+**Sources:** 12/18 available  
+**Items:** 54
 
 ---
 
@@ -75,8 +75,12 @@
 ### EU Digital Strategy
 *AI, EU digital policy*
 
-- [Commission launches Data Act legal helpdesk](https://digital-strategy.ec.europa.eu/en/news/commission-launches-data-act-legal-helpdesk)
-- [Data-driven transformation: introducing the BDTI essentials online course](https://digital-strategy.ec.europa.eu/en/news/data-driven-transformation-introducing-bdti-essentials-online-course)
+- [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
+- [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
+- [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
+- [Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors)
+- [Winners of the European Digital Connectivity Awards 2026](https://digital-strategy.ec.europa.eu/en/news/winners-european-digital-connectivity-awards-2026)
+- [Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU](https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
 
 ### ECIA News
 *Components, supply chains*
@@ -99,7 +103,7 @@
 | ECB Press | A | RSS | ok 11 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
+| Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 9 items |
@@ -109,7 +113,7 @@
 | KPMG EU Tax Centre | A | HTML | ok 6 items |
 | Private Equity News | A | HTML | err 401 Client Error: HTTP Forbidden for url: https://www.penews.com/ |
 | Knight Frank Research | B | HTML | ok 6 items |
-| EU Digital Strategy | B | HTML | ok 2 items |
+| EU Digital Strategy | B | HTML | ok 6 items |
 | ECIA News | B | HTML | ok 6 items |
 | Art Basel / UBS Art Market | B | HTML | ok 0 items |
 
