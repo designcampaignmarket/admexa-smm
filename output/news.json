@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-07T12:59:58.123820+00:00",
-  "fetched_at_human": "07 December 2026, 12:59 UTC",
+  "fetched_at": "2026-12-07T18:58:09.730494+00:00",
+  "fetched_at_human": "07 December 2026, 18:58 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 52,
+  "total_items": 53,
   "items": [
     {
       "source_id": "ecb",
@@ -107,19 +107,6 @@
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "summary": "",
       "date": "2026-12-01",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "summary": "",
-      "date": "2026-11-30",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -259,6 +246,45 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
+      "title": "Guidance: Brazil: tuberculosis test clinics for a UK visa",
+      "url": "https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa",
+      "summary": "Where to get tested for tuberculosis (TB) in Brazil for your UK visa application.",
+      "date": "2026-12-07",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Prove your English language abilities with a secure English language test (SELT)",
+      "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
+      "summary": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT).",
+      "date": "2026-12-07",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Bangladesh: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes",
+      "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+      "date": "2026-12-07",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
       "title": "Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance",
       "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
       "summary": "Guidance for sponsors on sponsor duties and compliance.",
@@ -302,19 +328,6 @@
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
       "date": "2026-12-07",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Prove your English language abilities with a secure English language test (SELT)",
-      "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
-      "summary": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT).",
-      "date": "2026-12-02",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -584,8 +597,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "title": "Commission seeks feedback on Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -597,8 +610,8 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
-      "title": "Commission seeks feedback on Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -700,7 +713,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 9 items"
+      "status": "ok 8 items"
     },
     {
       "source": "ESMA",
@@ -736,7 +749,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 9 items"
+      "status": "ok 11 items"
     },
     {
       "source": "ENISA",
