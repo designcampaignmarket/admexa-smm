@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 07 December 2026, 07:20 UTC  
+**Collected:** 07 December 2026, 12:59 UTC  
 **Sources:** 12/18 available  
-**Items:** 53
+**Items:** 52
 
 ---
 
@@ -20,7 +20,6 @@
 - [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 2026-12-02
 - [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 2026-12-01
 - [Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html) 2026-11-30
-- [Piero Cipollone: Interview with The Asian Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html) 2026-11-30
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -51,15 +50,15 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-04
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-04
+- [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2026-12-07
+- [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-07
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-07
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-07
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-02
 - [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
 - [Guidance: UK tuberculosis technical instructions](https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions) 2026-12-01
 - [Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa) 2026-12-01
 - [Guidance: UKRI endorsement: endorsed funders (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-endorsed-funders-global-talent-visa) 2026-12-01
-- [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-11-30
-- [Guidance: Illegal working civil penalties national report](https://www.gov.uk/government/publications/illegal-working-civil-penalties-anonymous-uk-report) 2026-11-30
 
 ### Knight Frank Research
 *Real estate*
@@ -77,9 +76,9 @@
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
 - [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
-- [Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors)
-- [Winners of the European Digital Connectivity Awards 2026](https://digital-strategy.ec.europa.eu/en/news/winners-european-digital-connectivity-awards-2026)
+- [Europe's technological sovereignty highlighted at UnitedXR Europe 2026](https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026)
 - [Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU](https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
+- [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 
 ### ECIA News
 *Components, supply chains*
@@ -99,7 +98,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 10 items |
+| ECB Press | A | RSS | ok 9 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
