@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-08T13:05:03.828905+00:00",
-  "fetched_at_human": "08 December 2026, 13:05 UTC",
+  "fetched_at": "2026-12-08T18:52:09.554525+00:00",
+  "fetched_at_human": "08 December 2026, 18:52 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 51,
+  "total_items": 50,
   "items": [
     {
       "source_id": "ecb",
@@ -341,19 +341,6 @@
       "url": "https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026",
       "summary": "Immigration Rules archive for 29 October 2026 to 29 November 2026.",
       "date": "2026-12-02",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: UK tuberculosis technical instructions",
-      "url": "https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions",
-      "summary": "Explains the pre-departure screening programme for applicants to the UK and provides guidance for those who conduct tuberculosis (TB) screening.",
-      "date": "2026-12-01",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -723,7 +710,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 9 items"
+      "status": "ok 8 items"
     },
     {
       "source": "ENISA",

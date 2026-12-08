@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 08 December 2026, 13:05 UTC  
+**Collected:** 08 December 2026, 18:52 UTC  
 **Sources:** 12/18 available  
-**Items:** 51
+**Items:** 50
 
 ---
 
@@ -57,7 +57,6 @@
 - [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2026-12-07
 - [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-07
 - [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
-- [Guidance: UK tuberculosis technical instructions](https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions) 2026-12-01
 
 ### Knight Frank Research
 *Real estate*
@@ -103,7 +102,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 9 items |
+| UK Visas and Immigration | B | RSS | ok 8 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
