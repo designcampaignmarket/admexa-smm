@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 08 December 2026, 07:03 UTC  
+**Collected:** 08 December 2026, 13:05 UTC  
 **Sources:** 12/18 available  
-**Items:** 53
+**Items:** 51
 
 ---
 
@@ -11,6 +11,7 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html) 2026-12-08
 - [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf) 2026-12-04
 - [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) 2026-12-04
 - [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html) 2026-12-02
@@ -18,7 +19,6 @@
 - [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html) 2026-12-02
 - [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html) 2026-12-02
 - [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 2026-12-02
-- [Piero Cipollone: Interview with The Banker](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html) 2026-12-01
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -49,17 +49,15 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-08
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-08
 - [Guidance: Brazil: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa) 2026-12-07
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-07
 - [Guidance: Bangladesh: country policy and information notes](https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes) 2026-12-07
 - [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2026-12-07
 - [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-07
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-07
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-07
 - [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
 - [Guidance: UK tuberculosis technical instructions](https://www.gov.uk/government/publications/uk-tuberculosis-technical-instructions) 2026-12-01
-- [Guidance: UKRI endorsement: employing or hosting institutions (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-employing-or-hosting-institutions-global-talent-visa) 2026-12-01
-- [Guidance: UKRI endorsement: endorsed funders (Global Talent visa)](https://www.gov.uk/government/publications/ukri-endorsement-endorsed-funders-global-talent-visa) 2026-12-01
 
 ### Knight Frank Research
 *Real estate*
@@ -74,12 +72,12 @@
 ### EU Digital Strategy
 *AI, EU digital policy*
 
+- [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
-- [Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)
 - [Europe's technological sovereignty highlighted at UnitedXR Europe 2026](https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026)
-- [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 - [Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors)
+- [Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU](https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
 
 ### ECIA News
 *Components, supply chains*
@@ -105,7 +103,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 11 items |
+| UK Visas and Immigration | B | RSS | ok 9 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
