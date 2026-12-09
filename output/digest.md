@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 09 December 2026, 07:33 UTC  
-**Sources:** 12/18 available  
-**Items:** 52
+**Collected:** 09 December 2026, 13:20 UTC  
+**Sources:** 11/18 available  
+**Items:** 51
 
 ---
 
@@ -17,8 +17,6 @@
 - [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html) 2026-12-02
 - [Philip R. Lane: Interview with Die Zeit](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html) 2026-12-02
 - [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html) 2026-12-02
-- [ECB publishes new digital euro progress report](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html) 2026-12-02
-- [Christine Lagarde: Why financial literacy matters for Europe’s future](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html) 2026-12-02
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -49,16 +47,17 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Form B(OTA): guidance](https://www.gov.uk/government/publications/form-bota-guidance) 2026-12-09
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-09
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-09
+- [Form: Application to register as British citizen: form EM](https://www.gov.uk/government/publications/application-to-register-as-british-citizen-form-em) 2026-12-09
 - [Form: Become a British citizen by naturalisation (form AN)](https://www.gov.uk/government/publications/become-a-british-citizen-by-naturalisation-form-an) 2026-12-09
 - [Form: Apply by post for British citizenship as a person of Chagossian descent (form BIOT)](https://www.gov.uk/government/publications/apply-by-post-for-british-citizenship-as-a-person-of-chagossian-descent-form-biot) 2026-12-09
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-08
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-08
 - [Guidance: Brazil: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa) 2026-12-07
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-07
 - [Guidance: Bangladesh: country policy and information notes](https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes) 2026-12-07
 - [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2026-12-07
 - [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-07
-- [Guidance: Immigration Rules archive: 29 October 2026 to 29 November 2026](https://www.gov.uk/government/publications/immigration-rules-archive-29-october-2026-to-29-november-2026) 2026-12-02
 
 ### Knight Frank Research
 *Real estate*
@@ -98,13 +97,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 8 items |
+| ECB Press | A | RSS | ok 6 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | ok 0 items |
+| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 10 items |
+| UK Visas and Immigration | B | RSS | ok 11 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
