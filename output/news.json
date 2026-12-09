@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-09T01:03:09.492082+00:00",
-  "fetched_at_human": "09 December 2026, 01:03 UTC",
+  "fetched_at": "2026-12-09T07:33:27.902789+00:00",
+  "fetched_at_human": "09 December 2026, 07:33 UTC",
   "max_age_days": 7,
-  "sources_ok": 11,
+  "sources_ok": 12,
   "sources_total": 18,
   "total_items": 52,
   "items": [
@@ -790,7 +790,7 @@
       "source": "Art Basel / UBS Art Market",
       "priority": "B",
       "method": "HTML",
-      "status": "err HTTPSConnectionPool(host='theartmarket.artbasel.com', port=443): Read timed out."
+      "status": "ok 0 items"
     }
   ]
 }
