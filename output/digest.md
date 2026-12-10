@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 09 December 2026, 13:20 UTC  
-**Sources:** 11/18 available  
-**Items:** 51
+**Collected:** 10 December 2026, 07:21 UTC  
+**Sources:** 12/18 available  
+**Items:** 54
 
 ---
 
@@ -11,16 +11,16 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html) 2026-12-10
+- [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html) 2026-12-09
 - [Philip R. Lane: Interview with Le Monde](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html) 2026-12-08
 - [Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf) 2026-12-04
 - [Boris Vujčić: The AI opportunity for the euro area and the ECB](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) 2026-12-04
-- [Boris Vujčić: Effective macroprudential policy in an uncertain world](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html) 2026-12-02
-- [Philip R. Lane: Interview with Die Zeit](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html) 2026-12-02
-- [Philip R. Lane: The euro yield curve: 2026 versus 2019](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html) 2026-12-02
 
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
 - [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
 - [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
 - [DRSP supervisory responsibilities remain unchanged following ESMA assessment](https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment)
@@ -30,7 +30,6 @@
 - [ESMA streamlines several Q&As as part of simplification efforts](https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts)
 - [ESMA specifies requirements to facilitate safe use of post-trade risk reduction services](https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction)
 - [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-27)
-- [ESMA finalises the review of guidelines on the delay in disclosure of inside information](https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -47,17 +46,21 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Democratic Republic of the Congo: country policy and information notes](https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes) 2026-12-09
+- [Guidance: Immigration Rules archive: 30 November 2026 to 8 December 2026](https://www.gov.uk/government/publications/immigration-rules-archive-30-november-2026-to-8-december-2026) 2026-12-09
+- [Using the ‘EU Exit: ID Document Check’ app](https://www.gov.uk/guidance/using-the-eu-exit-id-document-check-app) 2026-12-09
+- [Guidance: Terms and conditions for booking and taking the Life in the UK Test](https://www.gov.uk/government/publications/terms-and-conditions-for-booking-and-taking-the-life-in-the-uk-test) 2026-12-09
+- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-09
+- [Form: Apply to change your permission to allow access to public funds](https://www.gov.uk/government/publications/application-for-change-of-conditions-of-leave-to-allow-access-to-public-funds-if-your-circumstances-change) 2026-12-09
+- [Guidance: Information booklet for asylum applications](https://www.gov.uk/government/publications/information-booklet-for-asylum-applications) 2026-12-09
+- [Indefinite leave to remain in the UK: your rights and status](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status) 2026-12-09
+- [Guidance: Updates on the move to eVisas](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas) 2026-12-09
+- [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-09
+- [Guidance: Request copies of your personal immigration and borders information](https://www.gov.uk/government/publications/request-copies-of-your-personal-immigration-and-borders-information) 2026-12-09
 - [Guidance: Form B(OTA): guidance](https://www.gov.uk/government/publications/form-bota-guidance) 2026-12-09
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-09
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-09
 - [Form: Application to register as British citizen: form EM](https://www.gov.uk/government/publications/application-to-register-as-british-citizen-form-em) 2026-12-09
-- [Form: Become a British citizen by naturalisation (form AN)](https://www.gov.uk/government/publications/become-a-british-citizen-by-naturalisation-form-an) 2026-12-09
-- [Form: Apply by post for British citizenship as a person of Chagossian descent (form BIOT)](https://www.gov.uk/government/publications/apply-by-post-for-british-citizenship-as-a-person-of-chagossian-descent-form-biot) 2026-12-09
-- [Guidance: Brazil: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/brazil-tuberculosis-test-clinics-for-a-uk-visa) 2026-12-07
-- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-07
-- [Guidance: Bangladesh: country policy and information notes](https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes) 2026-12-07
-- [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2026-12-07
-- [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-07
 
 ### Knight Frank Research
 *Real estate*
@@ -76,18 +79,18 @@
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
 - [Europe's technological sovereignty highlighted at UnitedXR Europe 2026](https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026)
+- [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 - [Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors)
-- [Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU](https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu)
 
 ### ECIA News
 *Components, supply chains*
 
+- [ECIAâs Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
+- [December 9, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/09/december-9-the-source/)
 - [ECIA Publishes 2026 Annual Report](https://www.ecianow.org/2026/12/03/ecia-publishes-annual-report/)
 - [December 2, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/01/december-2-the-source/)
 - [ECIA Industry Alert: China Business Advisory – December 1, 2026](https://www.ecianow.org/2026/12/01/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors-copy/)
 - [ECIA Industry Alert: Immediate Export Control Changes on Advanced Computing Semiconductors – November 19, 2026](https://www.ecianow.org/2026/11/19/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors/)
-- [November 18, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/11/18/november-18/)
-- [ECIA Welcomes New Members Nov 2026](https://www.ecianow.org/2026/11/13/ecia-welcomes-new-members-nov-2026/)
 
 ---
 
@@ -97,13 +100,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 6 items |
+| ECB Press | A | RSS | ok 5 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
+| Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 11 items |
+| UK Visas and Immigration | B | RSS | ok 15 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 0 items |
 | CySEC | A | HTML | ok 0 items |
