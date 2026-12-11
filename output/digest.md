@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 10 December 2026, 07:21 UTC  
-**Sources:** 12/18 available  
+**Collected:** 11 December 2026, 05:18 UTC  
+**Sources:** 11/18 available  
 **Items:** 54
 
 ---
@@ -20,6 +20,8 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting)
+- [Jimmy Kvarnström appointed Vice-Chair of ESMA](https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma)
 - [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
 - [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
 - [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
@@ -28,8 +30,6 @@
 - [ESMA publishes latest edition of its newsletter](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45)
 - [ESMA proposes simpler EU Taxonomy reporting](https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting)
 - [ESMA streamlines several Q&As as part of simplification efforts](https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts)
-- [ESMA specifies requirements to facilitate safe use of post-trade risk reduction services](https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction)
-- [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-27)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -46,6 +46,12 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Ukrainian nationals in the UK: visa support](https://www.gov.uk/guidance/ukrainian-nationals-in-the-uk-visa-support) 2026-12-10
+- [UK visa support for Ukrainian nationals](https://www.gov.uk/guidance/support-for-family-members-of-british-nationals-in-ukraine-and-ukrainian-nationals-in-ukraine-and-the-uk) 2026-12-10
+- [Guidance: Visit: caseworker guidance](https://www.gov.uk/government/publications/visit-guidance) 2026-12-10
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-10
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-10
+- [Guidance: Sudan: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-sudan) 2026-12-10
 - [Guidance: Democratic Republic of the Congo: country policy and information notes](https://www.gov.uk/government/publications/democratic-republic-of-the-congo-country-policy-and-information-notes) 2026-12-09
 - [Guidance: Immigration Rules archive: 30 November 2026 to 8 December 2026](https://www.gov.uk/government/publications/immigration-rules-archive-30-november-2026-to-8-december-2026) 2026-12-09
 - [Using the ‘EU Exit: ID Document Check’ app](https://www.gov.uk/guidance/using-the-eu-exit-id-document-check-app) 2026-12-09
@@ -55,12 +61,6 @@
 - [Guidance: Information booklet for asylum applications](https://www.gov.uk/government/publications/information-booklet-for-asylum-applications) 2026-12-09
 - [Indefinite leave to remain in the UK: your rights and status](https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status) 2026-12-09
 - [Guidance: Updates on the move to eVisas](https://www.gov.uk/government/publications/updates-on-the-move-to-evisas) 2026-12-09
-- [Guidance: Workers and Temporary Workers - guidance for sponsors part 1: apply for a licence](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-1-apply-for-a-licence) 2026-12-09
-- [Guidance: Request copies of your personal immigration and borders information](https://www.gov.uk/government/publications/request-copies-of-your-personal-immigration-and-borders-information) 2026-12-09
-- [Guidance: Form B(OTA): guidance](https://www.gov.uk/government/publications/form-bota-guidance) 2026-12-09
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-09
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-09
-- [Form: Application to register as British citizen: form EM](https://www.gov.uk/government/publications/application-to-register-as-british-citizen-form-em) 2026-12-09
 
 ### Knight Frank Research
 *Real estate*
@@ -78,19 +78,19 @@
 - [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
 - [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
+- [G7 Cybersecurity Working Group concludes its 2026 session in Paris](https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris)
 - [Europe's technological sovereignty highlighted at UnitedXR Europe 2026](https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026)
-- [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 - [Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors)
 
 ### ECIA News
 *Components, supply chains*
 
+- [Why the Authorized Channel Still Wins: ECIA’s Victor Meijers on TrustedParts.com](https://www.ecianow.org/2026/12/10/why-the-authorized-channel-still-wins-ecias-victor-meijers-on-trustedparts-com/)
 - [ECIAâs Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
 - [December 9, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/09/december-9-the-source/)
 - [ECIA Publishes 2026 Annual Report](https://www.ecianow.org/2026/12/03/ecia-publishes-annual-report/)
 - [December 2, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/01/december-2-the-source/)
 - [ECIA Industry Alert: China Business Advisory – December 1, 2026](https://www.ecianow.org/2026/12/01/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors-copy/)
-- [ECIA Industry Alert: Immediate Export Control Changes on Advanced Computing Semiconductors – November 19, 2026](https://www.ecianow.org/2026/11/19/industry-alert-immediate-export-control-changes-on-advanced-computing-semiconductors/)
 
 ---
 
@@ -103,7 +103,7 @@
 | ECB Press | A | RSS | ok 5 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | ok 0 items |
+| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
