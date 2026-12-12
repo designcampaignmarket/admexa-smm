@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 11 December 2026, 22:53 UTC  
+**Collected:** 12 December 2026, 13:42 UTC  
 **Sources:** 12/18 available  
 **Items:** 52
 
