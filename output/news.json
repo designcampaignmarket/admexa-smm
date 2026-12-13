@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-12T13:42:58.483608+00:00",
-  "fetched_at_human": "12 December 2026, 13:42 UTC",
+  "fetched_at": "2026-12-13T07:19:58.740466+00:00",
+  "fetched_at_human": "13 December 2026, 07:19 UTC",
   "max_age_days": 7,
-  "sources_ok": 12,
+  "sources_ok": 11,
   "sources_total": 18,
   "total_items": 52,
   "items": [
@@ -718,7 +718,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 0 items"
+      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
     },
     {
       "source": "IEA",
