@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 16 December 2026, 01:54 UTC  
-**Sources:** 12/18 available  
+**Collected:** 16 December 2026, 16:42 UTC  
+**Sources:** 11/18 available  
 **Items:** 59
 
 ---
@@ -19,6 +19,9 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
+- [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
+- [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 - [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
 - [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets)
@@ -26,19 +29,16 @@
 - [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting)
 - [Jimmy Kvarnström appointed Vice-Chair of ESMA](https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma)
 - [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
-- [ESMA and national authorities to examine the use of AI in investment services](https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services)
-- [Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa)
-- [DRSP supervisory responsibilities remain unchanged following ESMA assessment](https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment)
 
 ### WealthBriefing
 *Private capital, family office*
 
+- [Exit Taxes On Wealthy Individuals Stir Debate In Europe](https://www.wealthbriefing.com/posts/exit-taxes-on-wealthy-individuals-stir-debate-in-europe)
+- [Coutts Names New Scottish Market Head](https://www.wealthbriefing.com/posts/coutts)
+- [Recognising Leaders In MENA Region Wealth Industry In Acclaim](https://www.wealthbriefing.com/posts/recognising-leaders-in-mena-region-wealth-industry-in-acclaim)
 - [Market Securities Launches Dubai Wealth Arm](https://www.wealthbriefing.com/posts/market-securities-launches-dubai-wealth-arm)
 - [Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study](https://www.wealthbriefing.com/posts/family-offices-keep-borrowing-capacity-in-reserve-deutsche-bank-pb-study)
 - [Apex Group Names New CEO Europe](https://www.wealthbriefing.com/posts/ceo)
-- [AJ Bell Becomes Latest UK Financial Sector Cyberattack Target](https://www.wealthbriefing.com/posts/aj-bell-becomes-latest-uk-financial-sector-cyberattack-target)
-- [Advisors Told To Plan 30 To 40 Years Ahead](https://www.wealthbriefing.com/posts/advisors-told-to-plan-30-to-40-years-ahead)
-- [UK Advice Group Cadell Launched To Buy, Back IFA Firms](https://www.wealthbriefing.com/posts/advicegroup)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -55,10 +55,11 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Family life and exceptional circumstances: caseworker guidance](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance) 2026-12-16
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-16
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-16
 - [Guidance: Form B(OS): guidance](https://www.gov.uk/government/publications/form-bos-guidance) 2026-12-15
 - [Guidance: Common travel area (immigration staff guidance)](https://www.gov.uk/government/publications/common-travel-area) 2026-12-15
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-15
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-15
 - [Guidance: Form AN: guidance](https://www.gov.uk/government/publications/form-an-guidance) 2026-12-14
 - [Guidance: Global Talent: caseworker guidance](https://www.gov.uk/government/publications/global-talent-appendix-w-workers) 2026-12-14
 - [Guidance: Form MN1: guidance](https://www.gov.uk/government/publications/form-mn1-guidance) 2026-12-14
@@ -69,7 +70,6 @@
 - [Guidance: Immigration Rules archive: 9 December 2026 to 9 December 2026](https://www.gov.uk/government/publications/immigration-rules-archive-9-december-2026-to-9-december-2026) 2026-12-11
 - [Guidance: Returns preparation: caseworker guidance](https://www.gov.uk/government/publications/returns-preparation) 2026-12-11
 - [Guidance: Transit: caseworker guidance](https://www.gov.uk/government/publications/transit-guidance) 2026-12-11
-- [Ukrainian nationals in the UK: visa support](https://www.gov.uk/guidance/ukrainian-nationals-in-the-uk-visa-support) 2026-12-10
 
 ### Knight Frank Research
 *Real estate*
@@ -84,12 +84,12 @@
 ### EU Digital Strategy
 *AI, EU digital policy*
 
+- [AliExpress outlines corrective measures to terminate breaches of the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act)
 - [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
-- [Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
+- [SNS JU set to support next generation 6G technologies with €225 million in funding](https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding)
+- [Commission publishes guidelines on trusted flaggers under Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act)
 - [Executive Vice-President Virkkunen and MEPs reaffirm commitment to an open, free internet at IGF 2026](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026)
-- [Commission and High Representative present Blueprint to counter foreign information manipulation and interference](https://digital-strategy.ec.europa.eu/en/news/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and)
-- [2026 EU Industrial Research & Development Investment Scoreboard shows EU companies are stepping up investment in sectors driving competitiveness](https://digital-strategy.ec.europa.eu/en/news/2026-eu-industrial-research-development-investment-scoreboard-shows-eu-companies-are-stepping)
 
 ### ECIA News
 *Components, supply chains*
@@ -112,7 +112,7 @@
 | ECB Press | A | RSS | ok 4 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | ok 0 items |
+| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
