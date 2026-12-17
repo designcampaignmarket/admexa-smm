@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 17 December 2026, 04:42 UTC  
-**Sources:** 10/18 available  
-**Items:** 52
+**Collected:** 17 December 2026, 12:24 UTC  
+**Sources:** 11/18 available  
+**Items:** 51
 
 ---
 
@@ -13,7 +13,6 @@
 
 - [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html) 2026-12-14
 - [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html) 2026-12-14
-- [Frank Elderson: Interview with Milano Finanza](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html) 2026-12-10
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -32,12 +31,12 @@
 ### WealthBriefing
 *Private capital, family office*
 
-- [Exit Taxes On Wealthy Individuals Stir Debate In Europe](https://www.wealthbriefing.com/posts/exit-taxes-on-wealthy-individuals-stir-debate-in-europe)
-- [Coutts Names New Scottish Market Head](https://www.wealthbriefing.com/posts/coutts)
-- [Recognising Leaders In MENA Region Wealth Industry In Acclaim](https://www.wealthbriefing.com/posts/recognising-leaders-in-mena-region-wealth-industry-in-acclaim)
-- [Market Securities Launches Dubai Wealth Arm](https://www.wealthbriefing.com/posts/market-securities-launches-dubai-wealth-arm)
-- [Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study](https://www.wealthbriefing.com/posts/family-offices-keep-borrowing-capacity-in-reserve-deutsche-bank-pb-study)
-- [Apex Group Names New CEO Europe](https://www.wealthbriefing.com/posts/ceo)
+- [AI Boom Stirs Dotcom Bubble Memories; Beware Private Credit Stresses - iCapital](https://www.wealthbriefing.com/posts/ai-boom-stirs-dotcom-bubble-memories-beware-private-credit-stresses-icapital)
+- [India’s 360 ONE Wealth Makes Senior Hire](https://www.wealthbriefing.com/posts/indias-360-one-wealth-makes-senior-hire)
+- [WisdomTree Continues ETF Expansion](https://www.wealthbriefing.com/posts/etfs)
+- [What It Means To Feel Wealthy In 2026](https://www.wealthbriefing.com/posts/what-it-means-to-feel-wealthy-in-2026)
+- [Hottinger Group Makes Senior Hires](https://www.wealthbriefing.com/posts/hires)
+- [Oppenheimer & Co Plans Zurich Base For European Business – Report](https://www.wealthbriefing.com/posts/oppenheimer-and-co-plans-zurich-base-for-european-business-report)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -45,7 +44,7 @@
 - [Euro Tax Flash from KPMG's EU Tax Centre](https://kpmg.com/xx/en/what-we-do/services/tax/regional-tax-centers/eu-tax-centre/eu-tax-flash.html)
 - [The European Commission’s ambitious tax simplification package](https://kpmg.com/xx/en/our-insights/eu-tax/the-european-commission-ambitious-tax-simplification-package.html)
 - [Country-by-Country Reporting](https://kpmg.com/xx/en/what-we-do/services/tax/regional-tax-centers/eu-tax-centre/country-by-country-reporting.html)
-- [EU Public CbyC implementation tracker](https://kpmg.com/content/dam/kpmgsites/xx/pdf/2026/10/eu-public-cbyc-november-2026.pdf)
+- [EU Public CbyC implementation tracker](https://kpmg.com/content/dam/kpmgsites/xx/pdf/2026/12/eu-public-cbyc-december-2026.pdf)
 - [Navigating the first wave of EU public country-by-country reporting](https://kpmg.com/xx/en/our-insights/eu-tax/navigating-the-first-wave-of-eu-public-country-by-country-reporting.html)
 - [KPMG BEPS 2.0 Tracker](https://kpmg.com/xx/en/our-insights/eu-tax/beps-tracker.html)
 
@@ -54,31 +53,31 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-17
+- [Guidance: Form T: guidance](https://www.gov.uk/government/publications/form-t-guidance) 2026-12-17
+- [Guidance: Form B(OTA): guidance](https://www.gov.uk/government/publications/form-bota-guidance) 2026-12-17
+- [Guidance: Nationality forms guide](https://www.gov.uk/government/publications/nationality-forms-guide) 2026-12-17
+- [Guidance: Registration as British if your mother had connection to a British Overseas Territory](https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory) 2026-12-17
+- [Guidance: Form S: guidance](https://www.gov.uk/government/publications/form-s-guidance) 2026-12-17
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-17
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-17
+- [Guidance: Form UKM: guidance](https://www.gov.uk/government/publications/form-ukm-guidance) 2026-12-17
+- [Guidance: Form RS1: guidance](https://www.gov.uk/government/publications/form-rs1-guidance) 2026-12-17
 - [Guidance: Family life and exceptional circumstances: caseworker guidance](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance) 2026-12-16
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-16
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-16
 - [Guidance: Form B(OS): guidance](https://www.gov.uk/government/publications/form-bos-guidance) 2026-12-15
 - [Guidance: Common travel area (immigration staff guidance)](https://www.gov.uk/government/publications/common-travel-area) 2026-12-15
 - [Guidance: Form AN: guidance](https://www.gov.uk/government/publications/form-an-guidance) 2026-12-14
 - [Guidance: Global Talent: caseworker guidance](https://www.gov.uk/government/publications/global-talent-appendix-w-workers) 2026-12-14
-- [Guidance: Form MN1: guidance](https://www.gov.uk/government/publications/form-mn1-guidance) 2026-12-14
-- [Guidance: Bangladesh: country policy and information notes](https://www.gov.uk/government/publications/bangladesh-country-policy-and-information-notes) 2026-12-14
-- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-14
-- [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-14
-- [Guidance: Overseas domestic workers: supporting documents](https://www.gov.uk/government/publications/overseas-domestic-workers-supporting-documents) 2026-12-11
-- [Guidance: Immigration Rules archive: 9 December 2026 to 9 December 2026](https://www.gov.uk/government/publications/immigration-rules-archive-9-december-2026-to-9-december-2026) 2026-12-11
-- [Guidance: Returns preparation: caseworker guidance](https://www.gov.uk/government/publications/returns-preparation) 2026-12-11
-- [Guidance: Transit: caseworker guidance](https://www.gov.uk/government/publications/transit-guidance) 2026-12-11
 
-### EU Digital Strategy
-*AI, EU digital policy*
+### Knight Frank Research
+*Real estate*
 
-- [AliExpress outlines corrective measures to terminate breaches of the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act)
-- [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
-- [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
-- [SNS JU set to support next generation 6G technologies with €225 million in funding](https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding)
-- [Commission publishes guidelines on trusted flaggers under Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act)
-- [Executive Vice-President Virkkunen and MEPs reaffirm commitment to an open, free internet at IGF 2026](https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026)
+- [Occupier CRE Outlook 2027: Moving Parts](https://www.knightfrank.com/research/reports/global/occupier-cre-outlook)
+- [Chinese ecommerce and trade in European logistics](https://www.knightfrank.com/research/reports/europe/chinese-ecommerce-and-trade-in-european-logistics)
+- [European Logistics Dashboard](https://www.knightfrank.com/content/d784c210-1ed8-4899-9741-7dd7ac04e47b/european-logistics-dashboard-2079)
+- [Asia Pacific Office Highlights](https://www.knightfrank.com/research/reports/apac/asia-pacific-office-highlights-20832)
+- [The Residence Report](https://www.knightfrank.com/research/reports/global/the-residence-report)
+- [Asia Pacific Logistics Highlights](https://www.knightfrank.com/research/reports/apac/asia-pacific-logistics-highlights-2083)
 
 ### ECIA News
 *Components, supply chains*
@@ -98,7 +97,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 3 items |
+| ECB Press | A | RSS | ok 2 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
@@ -110,8 +109,8 @@
 | CySEC | A | HTML | ok 0 items |
 | KPMG EU Tax Centre | A | HTML | ok 6 items |
 | Private Equity News | A | HTML | err 401 Client Error: HTTP Forbidden for url: https://www.penews.com/ |
-| Knight Frank Research | B | HTML | err 403 Client Error: Forbidden for url: https://www.knightfrank.com/research/report |
-| EU Digital Strategy | B | HTML | ok 6 items |
+| Knight Frank Research | B | HTML | ok 6 items |
+| EU Digital Strategy | B | HTML | ok 0 items |
 | ECIA News | B | HTML | ok 6 items |
 | Art Basel / UBS Art Market | B | HTML | ok 0 items |
 
