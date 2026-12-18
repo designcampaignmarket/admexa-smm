@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 18 December 2026, 11:59 UTC  
+**Collected:** 18 December 2026, 17:37 UTC  
 **Sources:** 12/18 available  
-**Items:** 60
+**Items:** 61
 
 ---
 
@@ -11,6 +11,7 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html) 2026-12-18
 - [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html) 2026-12-18
 - [Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html) 2026-12-17
 - [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) 2026-12-17
@@ -20,6 +21,8 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
+- [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28)
 - [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
 - [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
 - [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
@@ -28,16 +31,14 @@
 - [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets)
 - [ESMA seeks market input to assess the effectiveness of the Active Account Requirement](https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement)
 - [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting)
-- [Jimmy Kvarnström appointed Vice-Chair of ESMA](https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma)
-- [New EU-wide repository brings together financial education initiatives from national financial authorities](https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives)
 
 ### WealthBriefing
 *Private capital, family office*
 
-- [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
 - [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
 - [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
 - [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
+- [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
 - [M&G Investments Makes Senior Hire](https://www.wealthbriefing.com/posts/hire)
 - [AI Boom Stirs Dotcom Bubble Memories; Beware Private Credit Stresses - iCapital](https://www.wealthbriefing.com/posts/ai-boom-stirs-dotcom-bubble-memories-beware-private-credit-stresses-icapital)
 
@@ -56,6 +57,7 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Registering under special circumstances: caseworker guidance](https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances) 2026-12-18
 - [Guidance: Exemptions for visa applications: caseworker guidance](https://www.gov.uk/government/publications/exempt-exm) 2026-12-18
 - [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-18
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-18
@@ -70,7 +72,6 @@
 - [Guidance: Registration as British if your mother had connection to a British Overseas Territory](https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory) 2026-12-17
 - [Guidance: Form S: guidance](https://www.gov.uk/government/publications/form-s-guidance) 2026-12-17
 - [Guidance: Form UKM: guidance](https://www.gov.uk/government/publications/form-ukm-guidance) 2026-12-17
-- [Guidance: Form RS1: guidance](https://www.gov.uk/government/publications/form-rs1-guidance) 2026-12-17
 
 ### Knight Frank Research
 *Real estate*
@@ -98,7 +99,7 @@
 - [December 16, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/15/december-16-the-source/)
 - [ECIA Releases New PACE Course on Industry Standards](https://www.ecianow.org/2026/12/14/ecia-releases-new-pace-course-on-industry-standards/)
 - [Why the Authorized Channel Still Wins: ECIA’s Victor Meijers on TrustedParts.com](https://www.ecianow.org/2026/12/10/why-the-authorized-channel-still-wins-ecias-victor-meijers-on-trustedparts-com/)
-- [ECIAâs Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
+- [ECIA’s Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
 - [December 9, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/09/december-9-the-source/)
 - [ECIA Publishes 2026 Annual Report](https://www.ecianow.org/2026/12/03/ecia-publishes-annual-report/)
 
@@ -110,7 +111,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 5 items |
+| ECB Press | A | RSS | ok 6 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
