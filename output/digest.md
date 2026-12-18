@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 18 December 2026, 03:58 UTC  
+**Collected:** 18 December 2026, 11:59 UTC  
 **Sources:** 12/18 available  
-**Items:** 59
+**Items:** 60
 
 ---
 
@@ -11,6 +11,7 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html) 2026-12-18
 - [Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html) 2026-12-17
 - [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) 2026-12-17
 - [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html) 2026-12-14
@@ -33,12 +34,12 @@
 ### WealthBriefing
 *Private capital, family office*
 
+- [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
+- [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
+- [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
+- [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
+- [M&G Investments Makes Senior Hire](https://www.wealthbriefing.com/posts/hire)
 - [AI Boom Stirs Dotcom Bubble Memories; Beware Private Credit Stresses - iCapital](https://www.wealthbriefing.com/posts/ai-boom-stirs-dotcom-bubble-memories-beware-private-credit-stresses-icapital)
-- [India’s 360 ONE Wealth Makes Senior Hire](https://www.wealthbriefing.com/posts/indias-360-one-wealth-makes-senior-hire)
-- [UBP Downgrades Technology And US Equities To Neutral](https://www.wealthbriefing.com/posts/ubp-downgrades-technology-and-us-equities-to-neutral)
-- [WisdomTree Continues ETF Expansion](https://www.wealthbriefing.com/posts/etfs)
-- [What It Means To Feel Wealthy In 2026](https://www.wealthbriefing.com/posts/what-it-means-to-feel-wealthy-in-2026)
-- [Hottinger Group Makes Senior Hires](https://www.wealthbriefing.com/posts/hires)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -55,6 +56,10 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Exemptions for visa applications: caseworker guidance](https://www.gov.uk/government/publications/exempt-exm) 2026-12-18
+- [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-18
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-18
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-18
 - [Guidance: Registration as a British Overseas Territories citizen (BOTC(F))](https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf) 2026-12-17
 - [Guidance: Form UKF: guidance](https://www.gov.uk/government/publications/form-ukf-guidance) 2026-12-17
 - [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
@@ -64,12 +69,8 @@
 - [Guidance: Nationality forms guide](https://www.gov.uk/government/publications/nationality-forms-guide) 2026-12-17
 - [Guidance: Registration as British if your mother had connection to a British Overseas Territory](https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory) 2026-12-17
 - [Guidance: Form S: guidance](https://www.gov.uk/government/publications/form-s-guidance) 2026-12-17
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-17
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-17
 - [Guidance: Form UKM: guidance](https://www.gov.uk/government/publications/form-ukm-guidance) 2026-12-17
 - [Guidance: Form RS1: guidance](https://www.gov.uk/government/publications/form-rs1-guidance) 2026-12-17
-- [Guidance: Family life and exceptional circumstances: caseworker guidance](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance) 2026-12-16
-- [Guidance: Form B(OS): guidance](https://www.gov.uk/government/publications/form-bos-guidance) 2026-12-15
 
 ### Knight Frank Research
 *Real estate*
@@ -87,9 +88,9 @@
 - [AliExpress outlines corrective measures to terminate breaches of the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act)
 - [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
+- [The Commission, Australia’s eSafety Commissioner, and UK’s Ofcom take stock of cooperation on child safety online](https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online)
 - [Commission fines TikTok €1.91 billion for breaching the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act)
 - [SNS JU set to support next generation 6G technologies with €225 million in funding](https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding)
-- [Commission publishes guidelines on trusted flaggers under Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act)
 
 ### ECIA News
 *Components, supply chains*
@@ -109,7 +110,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 4 items |
+| ECB Press | A | RSS | ok 5 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
