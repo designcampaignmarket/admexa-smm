@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 18 December 2026, 17:37 UTC  
+**Collected:** 18 December 2026, 21:36 UTC  
 **Sources:** 12/18 available  
 **Items:** 61
 
@@ -99,7 +99,7 @@
 - [December 16, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/15/december-16-the-source/)
 - [ECIA Releases New PACE Course on Industry Standards](https://www.ecianow.org/2026/12/14/ecia-releases-new-pace-course-on-industry-standards/)
 - [Why the Authorized Channel Still Wins: ECIA’s Victor Meijers on TrustedParts.com](https://www.ecianow.org/2026/12/10/why-the-authorized-channel-still-wins-ecias-victor-meijers-on-trustedparts-com/)
-- [ECIA’s Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
+- [ECIAâs Industry Pulse: Electronic Component Trends and Sentiment November and Q4 2026](https://www.ecianow.org/2026/12/09/ecias-industry-pulse-electronic-component-trends-and-sentiment-november-and-q4-2026/)
 - [December 9, 2026- ECIA Newsletter, The Source](https://www.ecianow.org/2026/12/09/december-9-the-source/)
 - [ECIA Publishes 2026 Annual Report](https://www.ecianow.org/2026/12/03/ecia-publishes-annual-report/)
 
