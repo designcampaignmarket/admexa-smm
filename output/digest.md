@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 20 December 2026, 11:39 UTC  
-**Sources:** 11/18 available  
+**Collected:** 20 December 2026, 16:50 UTC  
+**Sources:** 12/18 available  
 **Items:** 61
 
 ---
@@ -35,12 +35,12 @@
 ### WealthBriefing
 *Private capital, family office*
 
+- [A Third Of Investors Consult AI Before Major Financial Decisions - PwC](https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc)
 - [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
 - [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
 - [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
 - [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
 - [M&G Investments Makes Senior Hire](https://www.wealthbriefing.com/posts/hire)
-- [AI Boom Stirs Dotcom Bubble Memories; Beware Private Credit Stresses - iCapital](https://www.wealthbriefing.com/posts/ai-boom-stirs-dotcom-bubble-memories-beware-private-credit-stresses-icapital)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -114,7 +114,7 @@
 | ECB Press | A | RSS | ok 6 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
+| Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
