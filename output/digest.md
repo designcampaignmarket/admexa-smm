@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 20 December 2026, 21:06 UTC  
+**Collected:** 21 December 2026, 03:59 UTC  
 **Sources:** 12/18 available  
 **Items:** 61
 
@@ -35,12 +35,12 @@
 ### WealthBriefing
 *Private capital, family office*
 
+- [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
 - [A Third Of Investors Consult AI Before Major Financial Decisions - PwC](https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc)
 - [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
 - [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
 - [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
 - [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
-- [M&G Investments Makes Senior Hire](https://www.wealthbriefing.com/posts/hire)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -57,6 +57,11 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
+- [Form: Register as a British citizen (form B(OTA))](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota) 2026-12-21
+- [Form: Application to register as British overseas territories citizen](https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen) 2026-12-21
+- [Form: Register as a British citizen (form RS1)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1) 2026-12-21
+- [Form: Register as a British citizen (form T)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t) 2026-12-21
 - [Guidance: Registering under special circumstances: caseworker guidance](https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances) 2026-12-18
 - [Guidance: Exemptions for visa applications: caseworker guidance](https://www.gov.uk/government/publications/exempt-exm) 2026-12-18
 - [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-18
@@ -67,11 +72,6 @@
 - [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
 - [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-17
 - [Guidance: Form T: guidance](https://www.gov.uk/government/publications/form-t-guidance) 2026-12-17
-- [Guidance: Form B(OTA): guidance](https://www.gov.uk/government/publications/form-bota-guidance) 2026-12-17
-- [Guidance: Nationality forms guide](https://www.gov.uk/government/publications/nationality-forms-guide) 2026-12-17
-- [Guidance: Registration as British if your mother had connection to a British Overseas Territory](https://www.gov.uk/government/publications/registration-as-british-if-your-mother-had-connection-to-a-british-overseas-territory) 2026-12-17
-- [Guidance: Form S: guidance](https://www.gov.uk/government/publications/form-s-guidance) 2026-12-17
-- [Guidance: Form UKM: guidance](https://www.gov.uk/government/publications/form-ukm-guidance) 2026-12-17
 
 ### Knight Frank Research
 *Real estate*
