@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 21 December 2026, 03:59 UTC  
+**Collected:** 21 December 2026, 14:15 UTC  
 **Sources:** 12/18 available  
-**Items:** 61
+**Items:** 64
 
 ---
 
@@ -11,6 +11,9 @@
 ### ECB Press
 *ECB decisions, banking*
 
+- [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html) 2026-12-21
+- [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html) 2026-12-21
+- [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf) 2026-12-21
 - [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html) 2026-12-18
 - [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html) 2026-12-18
 - [Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html) 2026-12-17
@@ -21,6 +24,8 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
+- [ESMA consults on simpler rules for CCP resolution colleges and resolution plans](https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans)
 - [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
 - [New Q&As available](https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28)
 - [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
@@ -29,18 +34,16 @@
 - [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
 - [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets)
-- [ESMA seeks market input to assess the effectiveness of the Active Account Requirement](https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement)
-- [ESMA identifies areas for improvement in intangible assets reporting](https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting)
 
 ### WealthBriefing
 *Private capital, family office*
 
 - [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
+- [Jersey Finance Deepens US Wealth, Digital Assets Push](https://www.wealthbriefing.com/posts/jersey-finance-deepens-us-wealth-digital-assets-push)
 - [A Third Of Investors Consult AI Before Major Financial Decisions - PwC](https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc)
 - [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
 - [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
 - [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
-- [Luxembourg Shakes Up Alternative Funds Regime](https://www.wealthbriefing.com/posts/luxembourg-shakes-up-alternative-funds-regime)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -57,6 +60,8 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-21
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-21
 - [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
 - [Form: Register as a British citizen (form B(OTA))](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota) 2026-12-21
 - [Form: Application to register as British overseas territories citizen](https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen) 2026-12-21
@@ -65,8 +70,6 @@
 - [Guidance: Registering under special circumstances: caseworker guidance](https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances) 2026-12-18
 - [Guidance: Exemptions for visa applications: caseworker guidance](https://www.gov.uk/government/publications/exempt-exm) 2026-12-18
 - [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-18
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-18
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-18
 - [Guidance: Registration as a British Overseas Territories citizen (BOTC(F))](https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf) 2026-12-17
 - [Guidance: Form UKF: guidance](https://www.gov.uk/government/publications/form-ukf-guidance) 2026-12-17
 - [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
@@ -111,7 +114,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 6 items |
+| ECB Press | A | RSS | ok 9 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
