@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 21 December 2026, 14:15 UTC  
-**Sources:** 12/18 available  
-**Items:** 64
+**Collected:** 22 December 2026, 00:04 UTC  
+**Sources:** 11/18 available  
+**Items:** 62
 
 ---
 
@@ -18,12 +18,11 @@
 - [ECB wage tracker at 2.7% in 2027](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html) 2026-12-18
 - [Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html) 2026-12-17
 - [Monetary policy decisions](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) 2026-12-17
-- [ECB selects design for new euro banknotes](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html) 2026-12-14
-- [ECB adopts opinions on appointment of its future President and two Executive Board members](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html) 2026-12-14
 
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
 - [ESMA consults on simpler rules for CCP resolution colleges and resolution plans](https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans)
 - [ESMA consults on strengthening CSD default management](https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management)
@@ -33,17 +32,16 @@
 - [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 - [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 - [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
-- [ESMA publishes its data-based assessment of the structure of EU equity markets](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets)
 
 ### WealthBriefing
 *Private capital, family office*
 
 - [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
+- [Changes At Top Of Liechtenstein's LLB Group](https://www.wealthbriefing.com/posts/changes-at-top-of-liechtensteins-llb-group)
 - [Jersey Finance Deepens US Wealth, Digital Assets Push](https://www.wealthbriefing.com/posts/jersey-finance-deepens-us-wealth-digital-assets-push)
+- [The Digital Dollar: An American Revolution Underway](https://www.wealthbriefing.com/posts/the-digital-dollar-an-american-revolution-underway)
 - [A Third Of Investors Consult AI Before Major Financial Decisions - PwC](https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc)
-- [Killik & Co Makes Senior Tech Hire](https://www.wealthbriefing.com/posts/tech)
-- [LarrainVial Asset Management appoints Universal Investment as Luxembourg ManCo](https://www.wealthbriefing.com/posts/larrainvial-asset-management-appoints-universal-investment-as-luxembourg-manco)
-- [Record Number Of Investment Trusts Change Manager In 2026](https://www.wealthbriefing.com/posts/trusts)
+- [Aquiline Agrees To Buy Most of UK’s W1M](https://www.wealthbriefing.com/posts/aquiline-agrees-to-buy-most-of-uks-w1m)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -60,6 +58,7 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-21
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-21
 - [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
@@ -74,7 +73,6 @@
 - [Guidance: Form UKF: guidance](https://www.gov.uk/government/publications/form-ukf-guidance) 2026-12-17
 - [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
 - [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-17
-- [Guidance: Form T: guidance](https://www.gov.uk/government/publications/form-t-guidance) 2026-12-17
 
 ### Knight Frank Research
 *Real estate*
@@ -114,10 +112,10 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 9 items |
+| ECB Press | A | RSS | ok 7 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | ok 0 items |
+| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
