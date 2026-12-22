@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 22 December 2026, 00:04 UTC  
-**Sources:** 11/18 available  
+**Collected:** 22 December 2026, 13:30 UTC  
+**Sources:** 12/18 available  
 **Items:** 62
 
 ---
@@ -37,11 +37,11 @@
 *Private capital, family office*
 
 - [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
-- [Changes At Top Of Liechtenstein's LLB Group](https://www.wealthbriefing.com/posts/changes-at-top-of-liechtensteins-llb-group)
-- [Jersey Finance Deepens US Wealth, Digital Assets Push](https://www.wealthbriefing.com/posts/jersey-finance-deepens-us-wealth-digital-assets-push)
-- [The Digital Dollar: An American Revolution Underway](https://www.wealthbriefing.com/posts/the-digital-dollar-an-american-revolution-underway)
-- [A Third Of Investors Consult AI Before Major Financial Decisions - PwC](https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc)
-- [Aquiline Agrees To Buy Most of UK’s W1M](https://www.wealthbriefing.com/posts/aquiline-agrees-to-buy-most-of-uks-w1m)
+- [Polish Family Foundations After 2027 Reform: What Entrepreneurial Families, Family Offices Should Consider](https://www.wealthbriefing.com/posts/polish-family-foundations-after-2027-reform-what-entrepreneurial-families-family-offices-should-consider)
+- [UK Inheritance Tax Receipts Rise; 2027 Squeeze Looms](https://www.wealthbriefing.com/posts/uk-inheritance-tax-receipts-rise-2027-squeeze-looms)
+- [State Street Names Chairman For Saudi Arabia Business](https://www.wealthbriefing.com/posts/state-street-names-chairman-for-saudi-arabia-business)
+- [Hawksford Names Mauritius Business Leader](https://www.wealthbriefing.com/posts/hawksford-names-mauritius-business-leader)
+- [UK-Based Quilter Financial Planning Adds Five Appointed Rep Firms](https://www.wealthbriefing.com/posts/uk-based-quilter-financial-planning-adds-five-appointed-rep-firms)
 
 ### KPMG EU Tax Centre
 *EU taxes*
@@ -58,9 +58,9 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-22
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-22
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-21
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-21
 - [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
 - [Form: Register as a British citizen (form B(OTA))](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota) 2026-12-21
 - [Form: Application to register as British overseas territories citizen](https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen) 2026-12-21
@@ -115,7 +115,7 @@
 | ECB Press | A | RSS | ok 7 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
+| Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
