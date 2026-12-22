@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 22 December 2026, 13:30 UTC  
+**Collected:** 22 December 2026, 22:44 UTC  
 **Sources:** 12/18 available  
 **Items:** 62
 
@@ -22,6 +22,7 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
 - [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
 - [ESMA consults on simpler rules for CCP resolution colleges and resolution plans](https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans)
@@ -31,7 +32,6 @@
 - [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
 - [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
 - [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
-- [ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
 
 ### WealthBriefing
 *Private capital, family office*
@@ -58,6 +58,7 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-22
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-22
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
@@ -72,7 +73,6 @@
 - [Guidance: Registration as a British Overseas Territories citizen (BOTC(F))](https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf) 2026-12-17
 - [Guidance: Form UKF: guidance](https://www.gov.uk/government/publications/form-ukf-guidance) 2026-12-17
 - [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
-- [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-17
 
 ### Knight Frank Research
 *Real estate*

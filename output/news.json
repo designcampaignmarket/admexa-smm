@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T13:30:03.186370+00:00",
-  "fetched_at_human": "22 December 2026, 13:30 UTC",
+  "fetched_at": "2026-12-22T22:44:58.920322+00:00",
+  "fetched_at_human": "22 December 2026, 22:44 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
@@ -94,6 +94,19 @@
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "summary": "",
       "date": "2026-12-17",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "esma",
+      "source_name": "ESMA",
+      "pillar": "EU markets regulation, MiCA",
+      "priority": "A",
+      "admexa_service": "Capital structure, digital assets",
+      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "summary": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR).",
+      "date": "",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -215,15 +228,15 @@
       "status": "new"
     },
     {
-      "source_id": "esma",
-      "source_name": "ESMA",
-      "pillar": "EU markets regulation, MiCA",
-      "priority": "A",
-      "admexa_service": "Capital structure, digital assets",
-      "title": "ESMA calls on investors to check the status of their crypto providers",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
-      "summary": "ESMA calls on investors to check the status of their crypto providers 15 December 2026 Digital Finance and Innovation Warnings and publications for investors The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not. Under th",
-      "date": "",
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Biometric information: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/biometric-information",
+      "summary": "Immigration staff guidance on managing an applicant's biometric information.",
+      "date": "2026-12-22",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -405,19 +418,6 @@
       "title": "Guidance: Immigration status and enforcement action: caseworker guidance",
       "url": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
       "summary": "Immigration staff guidance on considering immigration status and deciding enforcement action.",
-      "date": "2026-12-17",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Syria: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
-      "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
       "date": "2026-12-17",
       "fetch_method": "RSS",
       "status": "new"
