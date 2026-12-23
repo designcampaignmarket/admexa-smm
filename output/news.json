@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-23T13:07:50.153839+00:00",
-  "fetched_at_human": "23 December 2026, 13:07 UTC",
+  "fetched_at": "2026-12-23T22:35:21.769285+00:00",
+  "fetched_at_human": "23 December 2026, 22:35 UTC",
   "max_age_days": 7,
-  "sources_ok": 11,
+  "sources_ok": 12,
   "sources_total": 18,
   "total_items": 62,
   "items": [
@@ -233,6 +233,32 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
+      "title": "Guidance: Syria: country policy and information notes",
+      "url": "https://www.gov.uk/government/publications/syria-country-policy-and-information-notes",
+      "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+      "date": "2026-12-23",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Illegal working civil penalties for UK employers",
+      "url": "https://www.gov.uk/government/publications/illegal-working-penalties-uk-report",
+      "summary": "A quarterly report listing the fines (civil penalties) for illegal working given to employers in the UK.",
+      "date": "2026-12-23",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
       "title": "Guidance: Register of licensed sponsors: workers",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
@@ -392,32 +418,6 @@
       "title": "Guidance: Registration as a British Overseas Territories citizen (BOTC(F))",
       "url": "https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf",
       "summary": "Guidance for people born before July 2006 to unmarried fathers connected to a British overseas territory.",
-      "date": "2026-12-17",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Form UKF: guidance",
-      "url": "https://www.gov.uk/government/publications/form-ukf-guidance",
-      "summary": "Guidance to register as a British citizen if you were born to a British father and your parents were not married.",
-      "date": "2026-12-17",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Immigration status and enforcement action: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance",
-      "summary": "Immigration staff guidance on considering immigration status and deciding enforcement action.",
       "date": "2026-12-17",
       "fetch_method": "RSS",
       "status": "new"
@@ -848,7 +848,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
+      "status": "ok 0 items"
     },
     {
       "source": "IEA",

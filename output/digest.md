@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 23 December 2026, 13:07 UTC  
-**Sources:** 11/18 available  
+**Collected:** 23 December 2026, 22:35 UTC  
+**Sources:** 12/18 available  
 **Items:** 62
 
 ---
@@ -58,6 +58,8 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-23
+- [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-12-23
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-23
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-23
 - [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
@@ -71,8 +73,6 @@
 - [Guidance: Exemptions for visa applications: caseworker guidance](https://www.gov.uk/government/publications/exempt-exm) 2026-12-18
 - [Guidance: EU Settlement Scheme: caseworker guidance](https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance) 2026-12-18
 - [Guidance: Registration as a British Overseas Territories citizen (BOTC(F))](https://www.gov.uk/government/publications/registration-as-a-british-overseas-territories-citizen-botcf) 2026-12-17
-- [Guidance: Form UKF: guidance](https://www.gov.uk/government/publications/form-ukf-guidance) 2026-12-17
-- [Guidance: Immigration status and enforcement action: caseworker guidance](https://www.gov.uk/government/publications/immigration-status-and-enforcement-action-caseworker-guidance) 2026-12-17
 
 ### Knight Frank Research
 *Real estate*
@@ -115,7 +115,7 @@
 | ECB Press | A | RSS | ok 7 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
+| Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |
