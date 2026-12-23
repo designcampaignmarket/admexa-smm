@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 22 December 2026, 22:44 UTC  
+**Collected:** 23 December 2026, 04:50 UTC  
 **Sources:** 12/18 available  
 **Items:** 62
 
@@ -37,11 +37,11 @@
 *Private capital, family office*
 
 - [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
+- [Italy Softens Exit Tax Plan](https://www.wealthbriefing.com/posts/italy-softens-exit-tax-plan)
+- [Barclays Makes New Senior Wealth Management Hires](https://www.wealthbriefing.com/posts/appointments)
+- [MIFL Names New Chief Investment Officer](https://www.wealthbriefing.com/posts/cio)
 - [Polish Family Foundations After 2027 Reform: What Entrepreneurial Families, Family Offices Should Consider](https://www.wealthbriefing.com/posts/polish-family-foundations-after-2027-reform-what-entrepreneurial-families-family-offices-should-consider)
 - [UK Inheritance Tax Receipts Rise; 2027 Squeeze Looms](https://www.wealthbriefing.com/posts/uk-inheritance-tax-receipts-rise-2027-squeeze-looms)
-- [State Street Names Chairman For Saudi Arabia Business](https://www.wealthbriefing.com/posts/state-street-names-chairman-for-saudi-arabia-business)
-- [Hawksford Names Mauritius Business Leader](https://www.wealthbriefing.com/posts/hawksford-names-mauritius-business-leader)
-- [UK-Based Quilter Financial Planning Adds Five Appointed Rep Firms](https://www.wealthbriefing.com/posts/uk-based-quilter-financial-planning-adds-five-appointed-rep-firms)
 
 ### KPMG EU Tax Centre
 *EU taxes*
