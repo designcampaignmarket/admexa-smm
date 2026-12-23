@@ -1,7 +1,7 @@
 # ADMEXA News Digest
 
-**Collected:** 23 December 2026, 04:50 UTC  
-**Sources:** 12/18 available  
+**Collected:** 23 December 2026, 13:07 UTC  
+**Sources:** 11/18 available  
 **Items:** 62
 
 ---
@@ -22,6 +22,7 @@
 ### ESMA
 *EU markets regulation, MiCA*
 
+- [ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close](https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close)
 - [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
 - [ESMA publishes updated guidance on MiFIR transparency requirements](https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements)
 - [MMF stress test parameters now available](https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available)
@@ -31,7 +32,6 @@
 - [ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority](https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres)
 - [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their)
 - [ESMA strengthens risk-based supervision to support simplification across the EU](https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu)
-- [ESMA authorises fairCT as the Consolidated Tape Provider for bonds](https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds)
 
 ### WealthBriefing
 *Private capital, family office*
@@ -58,9 +58,9 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-23
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-23
 - [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-22
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-22
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
 - [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
 - [Form: Register as a British citizen (form B(OTA))](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota) 2026-12-21
@@ -90,9 +90,9 @@
 - [AliExpress outlines corrective measures to terminate breaches of the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act)
 - [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
 - [EU ban on AI ‘nudification' apps starts to apply](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
+- [AI Office presents expert findings on Frontier Robotics](https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics)
 - [The Commission, Australia’s eSafety Commissioner, and UK’s Ofcom take stock of cooperation on child safety online](https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online)
 - [Commission fines TikTok €1.91 billion for breaching the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act)
-- [SNS JU set to support next generation 6G technologies with €225 million in funding](https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding)
 
 ### ECIA News
 *Components, supply chains*
@@ -115,7 +115,7 @@
 | ECB Press | A | RSS | ok 7 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
-| Invest Europe | A | RSS | ok 0 items |
+| Invest Europe | A | RSS | err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/ |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
 | UK Visas and Immigration | B | RSS | ok 15 items |

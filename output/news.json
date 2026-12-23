@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-23T04:50:37.926755+00:00",
-  "fetched_at_human": "23 December 2026, 04:50 UTC",
+  "fetched_at": "2026-12-23T13:07:50.153839+00:00",
+  "fetched_at_human": "23 December 2026, 13:07 UTC",
   "max_age_days": 7,
-  "sources_ok": 12,
+  "sources_ok": 11,
   "sources_total": 18,
   "total_items": 62,
   "items": [
@@ -94,6 +94,19 @@
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "summary": "",
       "date": "2026-12-17",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "esma",
+      "source_name": "ESMA",
+      "pillar": "EU markets regulation, MiCA",
+      "priority": "A",
+      "admexa_service": "Capital structure, digital assets",
+      "title": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close",
+      "summary": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter , covering key activities and publications from November and December 2026. This edition opens with a seasonal me",
+      "date": "",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -215,32 +228,6 @@
       "status": "new"
     },
     {
-      "source_id": "esma",
-      "source_name": "ESMA",
-      "pillar": "EU markets regulation, MiCA",
-      "priority": "A",
-      "admexa_service": "Capital structure, digital assets",
-      "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
-      "summary": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds 15 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA) has authorised fairCT B.V. (fairCT) to start operating as the Consolidated Tape Provider (CTP) for bonds. The tape will bring together post-trade information from trading venues and approved publication arrangements (APAs) into a single, co",
-      "date": "",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Biometric information: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/biometric-information",
-      "summary": "Immigration staff guidance on managing an applicant's biometric information.",
-      "date": "2026-12-22",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
       "source_id": "ukvi",
       "source_name": "UK Visas and Immigration",
       "pillar": "Visas, relocation",
@@ -249,7 +236,7 @@
       "title": "Guidance: Register of licensed sponsors: workers",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -262,6 +249,19 @@
       "title": "Guidance: Register of licensed sponsors: students",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
       "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+      "date": "2026-12-23",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Biometric information: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/biometric-information",
+      "summary": "Immigration staff guidance on managing an applicant's biometric information.",
       "date": "2026-12-22",
       "fetch_method": "RSS",
       "status": "new"
@@ -701,6 +701,19 @@
       "pillar": "AI, EU digital policy",
       "priority": "B",
       "admexa_service": "Technology, regulation",
+      "title": "AI Office presents expert findings on Frontier Robotics",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+      "summary": "",
+      "date": "",
+      "fetch_method": "HTML",
+      "status": "new"
+    },
+    {
+      "source_id": "eu_digital",
+      "source_name": "EU Digital Strategy",
+      "pillar": "AI, EU digital policy",
+      "priority": "B",
+      "admexa_service": "Technology, regulation",
       "title": "The Commission, Australia’s eSafety Commissioner, and UK’s Ofcom take stock of cooperation on child safety online",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online",
       "summary": "",
@@ -716,19 +729,6 @@
       "admexa_service": "Technology, regulation",
       "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-      "summary": "",
-      "date": "",
-      "fetch_method": "HTML",
-      "status": "new"
-    },
-    {
-      "source_id": "eu_digital",
-      "source_name": "EU Digital Strategy",
-      "pillar": "AI, EU digital policy",
-      "priority": "B",
-      "admexa_service": "Technology, regulation",
-      "title": "SNS JU set to support next generation 6G technologies with €225 million in funding",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding",
       "summary": "",
       "date": "",
       "fetch_method": "HTML",
@@ -848,7 +848,7 @@
       "source": "Invest Europe",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 0 items"
+      "status": "err 404 Client Error: Not Found for url: https://www.investeurope.eu/feed/"
     },
     {
       "source": "IEA",
