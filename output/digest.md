@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 25 December 2026, 13:04 UTC  
+**Collected:** 25 December 2026, 22:29 UTC  
 **Sources:** 12/18 available  
-**Items:** 59
+**Items:** 57
 
 ---
 
@@ -15,7 +15,6 @@
 - [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html) 2026-12-21
 - [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html) 2026-12-21
 - [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf) 2026-12-21
-- [Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)](https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html) 2026-12-18
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -69,7 +68,6 @@
 - [Form: Application to register as British overseas territories citizen](https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen) 2026-12-21
 - [Form: Register as a British citizen (form RS1)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1) 2026-12-21
 - [Form: Register as a British citizen (form T)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t) 2026-12-21
-- [Guidance: Registering under special circumstances: caseworker guidance](https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances) 2026-12-18
 
 ### Knight Frank Research
 *Real estate*
@@ -109,13 +107,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 5 items |
+| ECB Press | A | RSS | ok 4 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 14 items |
+| UK Visas and Immigration | B | RSS | ok 13 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |

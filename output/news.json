@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-25T13:04:44.310066+00:00",
-  "fetched_at_human": "25 December 2026, 13:04 UTC",
+  "fetched_at": "2026-12-25T22:29:15.405845+00:00",
+  "fetched_at_human": "25 December 2026, 22:29 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 59,
+  "total_items": 57,
   "items": [
     {
       "source_id": "ecb",
@@ -55,19 +55,6 @@
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "summary": "",
       "date": "2026-12-21",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "summary": "",
-      "date": "2026-12-18",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -367,19 +354,6 @@
       "url": "https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t",
       "summary": "Register as a British citizen if you were born on or after 1 January 1983 and lived in the UK until the age of 10.",
       "date": "2026-12-21",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Registering under special circumstances: caseworker guidance",
-      "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
-      "summary": "Immigration staff guidance on when to grant an application to register as a British citizen under special circumstances.",
-      "date": "2026-12-18",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -791,7 +765,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 5 items"
+      "status": "ok 4 items"
     },
     {
       "source": "ESMA",
@@ -827,7 +801,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 14 items"
+      "status": "ok 13 items"
     },
     {
       "source": "ENISA",
