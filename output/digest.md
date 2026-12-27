@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 27 December 2026, 12:41 UTC  
+**Collected:** 27 December 2026, 21:53 UTC  
 **Sources:** 12/18 available  
 **Items:** 57
 
@@ -34,11 +34,11 @@
 *Private capital, family office*
 
 - [FROM THE EDITOR’S CHAIR: A Busy Year For Analysis, In-Depth Wealth Coverage](https://www.wealthbriefing.com/posts/from-the-editor-s-chair-a-busy-year-for-analysis-in-depth-wealth-coverage)
+- [Family Offices Face Tighter Talent Market](https://www.wealthbriefing.com/posts/family-offices-face-tighter-talent-market)
 - [Italy Softens Exit Tax Plan](https://www.wealthbriefing.com/posts/italy-softens-exit-tax-plan)
 - [Barclays Makes New Senior Wealth Management Hires](https://www.wealthbriefing.com/posts/appointments)
 - [MIFL Names New Chief Investment Officer](https://www.wealthbriefing.com/posts/cio)
 - [Polish Family Foundations After 2027 Reform: What Entrepreneurial Families, Family Offices Should Consider](https://www.wealthbriefing.com/posts/polish-family-foundations-after-2027-reform-what-entrepreneurial-families-family-offices-should-consider)
-- [UK Inheritance Tax Receipts Rise; 2027 Squeeze Looms](https://www.wealthbriefing.com/posts/uk-inheritance-tax-receipts-rise-2027-squeeze-looms)
 
 ### KPMG EU Tax Centre
 *EU taxes*
