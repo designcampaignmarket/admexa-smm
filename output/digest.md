@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 28 December 2026, 04:50 UTC  
+**Collected:** 28 December 2026, 15:37 UTC  
 **Sources:** 12/18 available  
-**Items:** 51
+**Items:** 49
 
 ---
 
@@ -12,8 +12,6 @@
 *ECB decisions, banking*
 
 - [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html) 2026-12-24
-- [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html) 2026-12-21
-- [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html) 2026-12-21
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -101,7 +99,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 3 items |
+| ECB Press | A | RSS | ok 1 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
