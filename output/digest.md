@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 27 December 2026, 21:53 UTC  
+**Collected:** 28 December 2026, 04:50 UTC  
 **Sources:** 12/18 available  
-**Items:** 57
+**Items:** 51
 
 ---
 
@@ -14,7 +14,6 @@
 - [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html) 2026-12-24
 - [ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html) 2026-12-21
 - [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html) 2026-12-21
-- [Philip R. Lane: The December 2026 monetary policy decision](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf) 2026-12-21
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -63,11 +62,6 @@
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-12-23
 - [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
 - [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
-- [Form: Register child under 18 as British citizen (form MN1)](https://www.gov.uk/government/publications/register-child-under-18-as-british-citizen-form-mn1) 2026-12-21
-- [Form: Register as a British citizen (form B(OTA))](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-bota) 2026-12-21
-- [Form: Application to register as British overseas territories citizen](https://www.gov.uk/government/publications/application-to-register-as-british-overseas-territories-citizen) 2026-12-21
-- [Form: Register as a British citizen (form RS1)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-rs1) 2026-12-21
-- [Form: Register as a British citizen (form T)](https://www.gov.uk/government/publications/register-as-a-british-citizen-form-t) 2026-12-21
 
 ### Knight Frank Research
 *Real estate*
@@ -107,13 +101,13 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 4 items |
+| ECB Press | A | RSS | ok 3 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 13 items |
+| UK Visas and Immigration | B | RSS | ok 8 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |
