@@ -1,6 +1,6 @@
 # ADMEXA News Digest
 
-**Collected:** 29 December 2026, 01:29 UTC  
+**Collected:** 29 December 2026, 14:34 UTC  
 **Sources:** 12/18 available  
 **Items:** 48
 
@@ -52,10 +52,10 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Turkey: country policy and information notes](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes) 2026-12-29
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-29
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-29
 - [Guidance: Russia: country policy and information notes](https://www.gov.uk/government/publications/russia-country-policy-and-information-notes) 2026-12-24
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-24
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-24
-- [Guidance: Turkey: country policy and information notes](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes) 2026-12-24
 - [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-23
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-12-23
 - [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
