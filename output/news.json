@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-28T15:37:29.163853+00:00",
-  "fetched_at_human": "28 December 2026, 15:37 UTC",
+  "fetched_at": "2026-12-29T01:29:35.375997+00:00",
+  "fetched_at_human": "29 December 2026, 01:29 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 49,
+  "total_items": 48,
   "items": [
     {
       "source_id": "ecb",
@@ -237,19 +237,6 @@
       "url": "https://www.gov.uk/government/publications/biometric-information",
       "summary": "Immigration staff guidance on managing an applicant's biometric information.",
       "date": "2026-12-22",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Prove your English language abilities with a secure English language test (SELT)",
-      "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt",
-      "summary": "For visa or citizenship applications, you may need to prove your knowledge of English by passing a secure English language test (SELT).",
-      "date": "2026-12-21",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -697,7 +684,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 8 items"
+      "status": "ok 7 items"
     },
     {
       "source": "ENISA",

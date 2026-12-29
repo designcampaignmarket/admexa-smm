@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 28 December 2026, 15:37 UTC  
+**Collected:** 29 December 2026, 01:29 UTC  
 **Sources:** 12/18 available  
-**Items:** 49
+**Items:** 48
 
 ---
 
@@ -59,7 +59,6 @@
 - [Guidance: Syria: country policy and information notes](https://www.gov.uk/government/publications/syria-country-policy-and-information-notes) 2026-12-23
 - [Guidance: Illegal working civil penalties for UK employers](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report) 2026-12-23
 - [Guidance: Biometric information: caseworker guidance](https://www.gov.uk/government/publications/biometric-information) 2026-12-22
-- [Prove your English language abilities with a secure English language test (SELT)](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt) 2026-12-21
 
 ### Knight Frank Research
 *Real estate*
@@ -105,7 +104,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 8 items |
+| UK Visas and Immigration | B | RSS | ok 7 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |
