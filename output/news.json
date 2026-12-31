@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-30T23:16:15.519059+00:00",
-  "fetched_at_human": "30 December 2026, 23:16 UTC",
+  "fetched_at": "2026-12-31T05:01:57.964038+00:00",
+  "fetched_at_human": "31 December 2026, 05:01 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 46,
+  "total_items": 48,
   "items": [
     {
       "source_id": "ecb",
@@ -146,6 +146,32 @@
       "url": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
       "summary": "ESMA strengthens risk-based supervision to support simplification across the EU 16 December 2026 Simplification and Burden Reduction Supervision The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, continues to implement risk-based supervision to make supervision across the EU more focused, efficient and proportionate. Under ESMA’s Simplificati",
       "date": "",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Student sponsor guidance",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+      "summary": "How to apply for a Student sponsor licence and how to sponsor a student.",
+      "date": "2026-12-31",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Student route: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance",
+      "summary": "Immigration staff guidance on how to consider applications from people to enter or remain in the UK as students.",
+      "date": "2026-12-31",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -658,7 +684,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 5 items"
+      "status": "ok 7 items"
     },
     {
       "source": "ENISA",

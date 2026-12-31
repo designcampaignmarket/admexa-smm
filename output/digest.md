@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 30 December 2026, 23:16 UTC  
+**Collected:** 31 December 2026, 05:01 UTC  
 **Sources:** 12/18 available  
-**Items:** 46
+**Items:** 48
 
 ---
 
@@ -52,6 +52,8 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Student sponsor guidance](https://www.gov.uk/government/publications/student-sponsor-guidance) 2026-12-31
+- [Guidance: Student route: caseworker guidance](https://www.gov.uk/government/publications/student-route-caseworker-guidance) 2026-12-31
 - [Financial evidence for Student and Child Student visa applicants](https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants) 2026-12-30
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-30
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-30
@@ -102,7 +104,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 5 items |
+| UK Visas and Immigration | B | RSS | ok 7 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |
