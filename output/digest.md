@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 31 December 2026, 13:54 UTC  
+**Collected:** 31 December 2026, 23:10 UTC  
 **Sources:** 12/18 available  
-**Items:** 47
+**Items:** 50
 
 ---
 
@@ -47,13 +47,16 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Zimbabwe: country policy and information notes](https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes) 2026-12-31
+- [Guidance: Powers and operational procedure: caseworker guidance](https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance) 2026-12-31
+- [Guidance: Permitting access to public funds](https://www.gov.uk/government/publications/access-to-public-funds-within-family-private-life-and-hong-kong-bno-routes) 2026-12-31
+- [Guidance: Improvements to administrative review processing times](https://www.gov.uk/government/publications/improvements-to-administrative-review-processing-times) 2026-12-31
 - [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-31
 - [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-31
 - [Guidance: Student sponsor guidance](https://www.gov.uk/government/publications/student-sponsor-guidance) 2026-12-31
 - [Guidance: Student route: caseworker guidance](https://www.gov.uk/government/publications/student-route-caseworker-guidance) 2026-12-31
 - [Financial evidence for Student and Child Student visa applicants](https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants) 2026-12-30
 - [Guidance: Turkey: country policy and information notes](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes) 2026-12-29
-- [Guidance: Russia: country policy and information notes](https://www.gov.uk/government/publications/russia-country-policy-and-information-notes) 2026-12-24
 
 ### Knight Frank Research
 *Real estate*
@@ -99,7 +102,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 7 items |
+| UK Visas and Immigration | B | RSS | ok 10 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |
