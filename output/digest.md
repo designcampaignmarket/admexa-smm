@@ -1,17 +1,12 @@
 # ADMEXA News Digest
 
-**Collected:** 31 December 2026, 05:01 UTC  
+**Collected:** 31 December 2026, 13:54 UTC  
 **Sources:** 12/18 available  
-**Items:** 48
+**Items:** 47
 
 ---
 
 ## Priority A
-
-### ECB Press
-*ECB decisions, banking*
-
-- [Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html) 2026-12-24
 
 ### ESMA
 *EU markets regulation, MiCA*
@@ -52,11 +47,11 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-31
+- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-31
 - [Guidance: Student sponsor guidance](https://www.gov.uk/government/publications/student-sponsor-guidance) 2026-12-31
 - [Guidance: Student route: caseworker guidance](https://www.gov.uk/government/publications/student-route-caseworker-guidance) 2026-12-31
 - [Financial evidence for Student and Child Student visa applicants](https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants) 2026-12-30
-- [Guidance: Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers) 2026-12-30
-- [Guidance: Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) 2026-12-30
 - [Guidance: Turkey: country policy and information notes](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes) 2026-12-29
 - [Guidance: Russia: country policy and information notes](https://www.gov.uk/government/publications/russia-country-policy-and-information-notes) 2026-12-24
 
@@ -98,7 +93,7 @@
 |--------|----------|--------|--------|
 | STEP Blog | A | RSS | err 403 Client Error: Forbidden for url: https://blog.step.org/feed/ |
 | OECD Taxation | A | RSS | err 403 Client Error: Forbidden for url: https://www.oecd.org/newsroom/taxation.xml |
-| ECB Press | A | RSS | ok 1 items |
+| ECB Press | A | RSS | ok 0 items |
 | ESMA | A | RSS | ok 10 items |
 | FATF | A | RSS | err 403 Client Error: Forbidden for url: https://www.fatf-gafi.org/en/the-fatf/news. |
 | Invest Europe | A | RSS | ok 0 items |

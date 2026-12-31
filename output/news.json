@@ -1,24 +1,11 @@
 {
-  "fetched_at": "2026-12-31T05:01:57.964038+00:00",
-  "fetched_at_human": "31 December 2026, 05:01 UTC",
+  "fetched_at": "2026-12-31T13:54:36.679979+00:00",
+  "fetched_at_human": "31 December 2026, 13:54 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 48,
+  "total_items": 47,
   "items": [
-    {
-      "source_id": "ecb",
-      "source_name": "ECB Press",
-      "pillar": "ECB decisions, banking",
-      "priority": "A",
-      "admexa_service": "Banking architecture",
-      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "summary": "",
-      "date": "2026-12-24",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
     {
       "source_id": "esma",
       "source_name": "ESMA",
@@ -155,6 +142,32 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
+      "title": "Guidance: Register of licensed sponsors: workers",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+      "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+      "date": "2026-12-31",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Register of licensed sponsors: students",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+      "date": "2026-12-31",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
       "title": "Guidance: Student sponsor guidance",
       "url": "https://www.gov.uk/government/publications/student-sponsor-guidance",
       "summary": "How to apply for a Student sponsor licence and how to sponsor a student.",
@@ -184,32 +197,6 @@
       "title": "Financial evidence for Student and Child Student visa applicants",
       "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
       "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
-      "date": "2026-12-30",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Register of licensed sponsors: workers",
-      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-      "summary": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-      "date": "2026-12-30",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Register of licensed sponsors: students",
-      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-      "summary": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
       "date": "2026-12-30",
       "fetch_method": "RSS",
       "status": "new"
@@ -648,7 +635,7 @@
       "source": "ECB Press",
       "priority": "A",
       "method": "RSS",
-      "status": "ok 1 items"
+      "status": "ok 0 items"
     },
     {
       "source": "ESMA",
