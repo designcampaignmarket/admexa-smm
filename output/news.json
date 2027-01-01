@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-31T23:10:10.633210+00:00",
-  "fetched_at_human": "31 December 2026, 23:10 UTC",
+  "fetched_at": "2027-01-01T05:25:46.736612+00:00",
+  "fetched_at_human": "01 January 2027, 05:25 UTC",
   "max_age_days": 7,
   "sources_ok": 12,
   "sources_total": 18,
-  "total_items": 50,
+  "total_items": 55,
   "items": [
     {
       "source_id": "esma",
@@ -142,6 +142,84 @@
       "pillar": "Visas, relocation",
       "priority": "B",
       "admexa_service": "Relocation, international life",
+      "title": "Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance",
+      "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance",
+      "summary": "Guidance for sponsors on sponsor duties and compliance.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Skilled Worker visa: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance",
+      "summary": "Immigration staff guidance on considering applications under the Skilled Worker route.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Sponsor a worker: sponsor guidance part 2",
+      "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker",
+      "summary": "Guidance for sponsors on sponsoring a worker.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Skilled Worker visa: temporary shortage list",
+      "url": "https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list",
+      "summary": "Check which jobs are on the temporary shortage list in the UK.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Dependent family members in work routes: caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/dependent-family-members-in-work-routes-immigration-staff-guidance",
+      "summary": "Immigration staff guidance on considering applications from people who wish to enter or remain in the UK as a dependent family member.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
+      "title": "Guidance: Sponsor a Skilled Worker",
+      "url": "https://www.gov.uk/government/publications/sponsor-a-skilled-worker",
+      "summary": "Guidance for sponsors on sponsoring a Skilled Worker.",
+      "date": "2027-01-01",
+      "fetch_method": "RSS",
+      "status": "new"
+    },
+    {
+      "source_id": "ukvi",
+      "source_name": "UK Visas and Immigration",
+      "pillar": "Visas, relocation",
+      "priority": "B",
+      "admexa_service": "Relocation, international life",
       "title": "Guidance: Zimbabwe: country policy and information notes",
       "url": "https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes",
       "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
@@ -250,19 +328,6 @@
       "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
       "summary": "Find out how much money you need to get a Student or Child Student visa, and how to prove you have the money.",
       "date": "2026-12-30",
-      "fetch_method": "RSS",
-      "status": "new"
-    },
-    {
-      "source_id": "ukvi",
-      "source_name": "UK Visas and Immigration",
-      "pillar": "Visas, relocation",
-      "priority": "B",
-      "admexa_service": "Relocation, international life",
-      "title": "Guidance: Turkey: country policy and information notes",
-      "url": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
-      "summary": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
-      "date": "2026-12-29",
       "fetch_method": "RSS",
       "status": "new"
     },
@@ -710,7 +775,7 @@
       "source": "UK Visas and Immigration",
       "priority": "B",
       "method": "RSS",
-      "status": "ok 10 items"
+      "status": "ok 15 items"
     },
     {
       "source": "ENISA",

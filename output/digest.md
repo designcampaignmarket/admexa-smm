@@ -1,8 +1,8 @@
 # ADMEXA News Digest
 
-**Collected:** 31 December 2026, 23:10 UTC  
+**Collected:** 01 January 2027, 05:25 UTC  
 **Sources:** 12/18 available  
-**Items:** 50
+**Items:** 55
 
 ---
 
@@ -47,6 +47,12 @@
 ### UK Visas and Immigration
 *Visas, relocation*
 
+- [Guidance: Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance) 2027-01-01
+- [Guidance: Skilled Worker visa: caseworker guidance](https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance) 2027-01-01
+- [Guidance: Sponsor a worker: sponsor guidance part 2](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker) 2027-01-01
+- [Guidance: Skilled Worker visa: temporary shortage list](https://www.gov.uk/government/publications/skilled-worker-visa-temporary-shortage-list) 2027-01-01
+- [Guidance: Dependent family members in work routes: caseworker guidance](https://www.gov.uk/government/publications/dependent-family-members-in-work-routes-immigration-staff-guidance) 2027-01-01
+- [Guidance: Sponsor a Skilled Worker](https://www.gov.uk/government/publications/sponsor-a-skilled-worker) 2027-01-01
 - [Guidance: Zimbabwe: country policy and information notes](https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes) 2026-12-31
 - [Guidance: Powers and operational procedure: caseworker guidance](https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance) 2026-12-31
 - [Guidance: Permitting access to public funds](https://www.gov.uk/government/publications/access-to-public-funds-within-family-private-life-and-hong-kong-bno-routes) 2026-12-31
@@ -56,7 +62,6 @@
 - [Guidance: Student sponsor guidance](https://www.gov.uk/government/publications/student-sponsor-guidance) 2026-12-31
 - [Guidance: Student route: caseworker guidance](https://www.gov.uk/government/publications/student-route-caseworker-guidance) 2026-12-31
 - [Financial evidence for Student and Child Student visa applicants](https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants) 2026-12-30
-- [Guidance: Turkey: country policy and information notes](https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes) 2026-12-29
 
 ### Knight Frank Research
 *Real estate*
@@ -102,7 +107,7 @@
 | Invest Europe | A | RSS | ok 0 items |
 | IEA | B | RSS | err 403 Client Error: Forbidden for url: https://www.iea.org/rssfeed.xml |
 | ITIJ | B | RSS | ok 0 items |
-| UK Visas and Immigration | B | RSS | ok 10 items |
+| UK Visas and Immigration | B | RSS | ok 15 items |
 | ENISA | B | RSS | err 404 Client Error: Not Found for url: https://www.enisa.europa.eu/topics/enisa-ne |
 | WealthBriefing | A | HTML | ok 6 items |
 | CySEC | A | HTML | ok 0 items |
